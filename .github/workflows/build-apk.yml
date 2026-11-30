@@ -1,14 +1,9 @@
 name: Build Android APK
 
 on:
-  workflow_dispatch:
   push:
-    branches:
-      - main
-
-env:
-  ANDROID_HOME: /usr/local/lib/android/sdk
-  ANDROID_SDK_ROOT: /usr/local/lib/android/sdk
+    branches: [ main, master ]
+  workflow_dispatch:
 
 jobs:
   build:
@@ -31,65 +26,63 @@ jobs:
 
       - name: Accept Android SDK licenses and install packages
         run: |
-          mkdir -p "$ANDROID_HOME/cmdline-tools"
-          yes | sdkmanager --licenses >/dev/null 2>&1 || true
-          sdkmanager --install "platform-tools" "platforms;android-34" "build-tools;34.0.0" >/dev/null 2>&1 || true
+          yes | sdkmanager --licenses || true
 
       - name: Install dependencies and sync Capacitor
         run: |
           npm install
-          npx cap add android
+          npx cap add android || true
           npx cap sync android
 
       - name: Set Exact RBC Company Logo as Android App Icon
         run: |
+          pip install pillow
           python3 - << 'EOF'
-          import os, glob
+          import os
           from PIL import Image
-          src = "assets/icon.png" if os.path.exists("assets/icon.png") else "www/logo.png"
-          img = Image.open(src).convert("RGBA")
-          sizes = {
-              "mipmap-mdpi": 48,
-              "mipmap-hdpi": 72,
-              "mipmap-xhdpi": 96,
-              "mipmap-xxhdpi": 144,
-              "mipmap-xxxhdpi": 192
-          }
-          for folder, sz in sizes.items():
-              d = f"android/app/src/main/res/{folder}"
-              if os.path.isdir(d):
-                  resized = img.resize((sz, sz), Image.LANCZOS)
-                  for target in ["ic_launcher.png", "ic_launcher_round.png", "ic_launcher_foreground.png"]:
-                      p = os.path.join(d, target)
-                      resized.save(p, "PNG")
-          bg_xml = "android/app/src/main/res/values/ic_launcher_background.xml"
-          os.makedirs(os.path.dirname(bg_xml), exist_ok=True)
-          with open(bg_xml, "w", encoding="utf-8") as f:
-              f.write('<?xml version="1.0" encoding="utf-8"?>\n<resources>\n    <color name="ic_launcher_background">#FFFFFF</color>\n</resources>\n')
-          for v26 in glob.glob("android/app/src/main/res/mipmap-anydpi-v26/*.xml"):
-              with open(v26, "w", encoding="utf-8") as f:
-                  f.write('<?xml version="1.0" encoding="utf-8"?>\n<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">\n    <background android:drawable="@color/ic_launcher_background"/>\n    <foreground android:drawable="@mipmap/ic_launcher_foreground"/>\n</adaptive-icon>\n')
+
+          icon_path = "assets/icon.png" if os.path.exists("assets/icon.png") else "www/logo.png"
+          if os.path.exists(icon_path):
+              img = Image.open(icon_path).convert("RGBA")
+              sizes = {
+                  "mipmap-mdpi": 48,
+                  "mipmap-hdpi": 72,
+                  "mipmap-xhdpi": 96,
+                  "mipmap-xxhdpi": 144,
+                  "mipmap-xxxhdpi": 192,
+              }
+              res_dir = "android/app/src/main/res"
+              for folder, size in sizes.items():
+                  target_dir = os.path.join(res_dir, folder)
+                  os.makedirs(target_dir, exist_ok=True)
+                  resized = img.resize((size, size), Image.LANCZOS)
+                  resized.save(os.path.join(target_dir, "ic_launcher.png"))
+                  resized.save(os.path.join(target_dir, "ic_launcher_round.png"))
           EOF
 
       - name: Ensure storage & share permissions in AndroidManifest
         run: |
-          python3 - << 'EOF'
-          p = "android/app/src/main/AndroidManifest.xml"
-          with open(p, "r", encoding="utf-8") as f:
+          MANIFEST="android/app/src/main/AndroidManifest.xml"
+          if [ -f "$MANIFEST" ]; then
+            python3 - << 'EOF'
+          manifest_path = "android/app/src/main/AndroidManifest.xml"
+          with open(manifest_path, "r", encoding="utf-8") as f:
               content = f.read()
-          perms = [
-              '<uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />',
-              '<uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />',
-              '<uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />'
+
+          permissions = [
+              '    <uses-permission android:name="android.permission.INTERNET" />',
+              '    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />',
+              '    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />'
           ]
-          for perm in perms:
-              if perm not in content:
+
+          for perm in permissions:
+              if perm.strip() not in content:
                   content = content.replace("<application", perm + "\n    <application", 1)
-          if "android:requestLegacyExternalStorage" not in content:
-              content = content.replace("<application", '<application android:requestLegacyExternalStorage="true"', 1)
-          with open(p, "w", encoding="utf-8") as f:
+
+          with open(manifest_path, "w", encoding="utf-8") as f:
               f.write(content)
           EOF
+          fi
 
       - name: Build debug APK
         run: |
@@ -100,5 +93,5 @@ jobs:
       - name: Upload APK artifact
         uses: actions/upload-artifact@v4
         with:
-          name: rbc-company-apk
+          name: app-debug
           path: android/app/build/outputs/apk/debug/app-debug.apk
