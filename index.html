@@ -1,0 +1,2388 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RBC Company</title>
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Tahoma,Arial;background:#f3f5f9;color:#202b3c}
+header{background:#102b50;color:white;padding:16px;text-align:center}
+.brand-head{display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap}
+.brand-logo-top{width:52px;height:52px;border-radius:10px;background:white;padding:3px;object-fit:contain}
+.sync-strip{display:inline-flex;align-items:center;gap:6px;background:#ffffff1c;padding:4px 10px;border-radius:16px;font-size:11px;margin-top:8px;cursor:pointer}
+.sync-dot{width:8px;height:8px;border-radius:50%;background:#2ecc71}
+.sync-dot.off{background:#f39c12}
+.role-tag{display:inline-block;background:#ffffff24;padding:2px 8px;border-radius:10px;font-size:11px;margin-right:6px}
+nav{display:flex;overflow-x:auto;background:#173c68;padding:7px;gap:5px}
+nav button{white-space:nowrap;border:0;border-radius:6px;padding:10px;background:#28527e;color:white}
+nav button.active{background:white;color:#173c68}
+main{padding:12px;max-width:1100px;margin:auto}
+.page{display:none}.page.active{display:block}
+h3{color:#173c68}
+.card{background:white;border-radius:10px;padding:14px;margin:10px 0;box-shadow:0 2px 8px #0000000c}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.stat{background:white;padding:14px;border-radius:9px;border-right:4px solid #2365a5}
+.stat small{color:#68778a}.stat strong{display:block;font-size:19px;margin-top:8px;color:#173c68;overflow-wrap:anywhere}
+input,select,textarea{width:100%;padding:11px;border:1px solid #ccd5e0;border-radius:7px;margin:5px 0 12px;font-family:inherit}
+label{font-size:13px;font-weight:bold}
+button{cursor:pointer;font-family:inherit}
+.btn{border:0;border-radius:7px;padding:10px 14px;background:#1b5b98;color:white;margin:3px}
+.green{background:#16834d}.red{background:#c0392b}.gray{background:#68778a}.orange{background:#d77a16}.purple{background:#6c3483}
+.small{padding:6px 9px;font-size:12px}
+table{width:100%;border-collapse:collapse;background:white;font-size:12px}
+th,td{padding:8px 5px;border-bottom:1px solid #e6eaf0;text-align:right;vertical-align:middle}
+th{background:#edf3f9;color:#173c68;white-space:nowrap}
+.table-wrap{overflow-x:auto;margin-top:10px}
+.actions{display:flex;gap:4px;flex-wrap:wrap}
+.empty{text-align:center;color:#8492a4;padding:20px}
+.notice{padding:10px;background:#eaf3ff;border-radius:7px;font-size:13px;margin-bottom:10px}
+.lock-banner{padding:10px;background:#fff4e5;border-right:4px solid #d77a16;border-radius:7px;font-size:12px;margin-bottom:10px;color:#7a4100}
+.total{font-size:18px;font-weight:bold;color:#173c68}
+.badge{display:inline-block;padding:2px 8px;border-radius:10px;font-size:11px;font-weight:bold}
+.b-cur{background:#e8f8f0;color:#16834d}
+.b-prev{background:#fef5e7;color:#b9770e}
+.calc-line{display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px dashed #e0e8f2;font-size:13px}
+.calc-line:last-child{border-bottom:0}
+.res-box{padding:14px;border-radius:8px;text-align:center;font-size:18px;font-weight:bold;margin-top:10px}
+.res-ok{background:#e8f8f0;color:#11693c;border:1px solid #a9dfbf}
+.res-warn{background:#fdedec;color:#a93226;border:1px solid #f5b7b1}
+.res-info{background:#ebf5fb;color:#1b4f72;border:1px solid #aed6f1}
+.img-modal{display:none;position:fixed;inset:0;background:#00000088;z-index:100;overflow-y:auto;padding:14px}
+.img-modal-box{background:white;max-width:740px;margin:10px auto;border-radius:12px;padding:16px}
+.img-modal-box img{width:100%;border:1px solid #ccd5e0;border-radius:8px;margin-top:10px}
+footer{text-align:center;color:#8793a2;padding:20px;font-size:12px}
+@media(min-width:700px){.grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media print{nav,header,.no-print,footer{display:none!important}body{background:white}main{padding:0}.page{display:none!important}#invoicePrint,#receiptPrint{display:block!important}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="brand-head">
+    <img id="headerLogo" class="brand-logo-top" src="data:image/png;base64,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" alt="RBC Company Logo">
+    <div>
+      <h2 id="headerName" style="margin:0">RBC Company</h2>
+      <small id="headerSlogan">TOGETHER FOR A BETTER FUTURE | سیستم مدیریت فروش و حسابداری</small>
+    </div>
+  </div>
+  <div class="sync-strip no-print" onclick="syncTeamData(true)">
+    <span id="syncDot" class="sync-dot"></span>
+    <span id="syncLabel">آفلاین آماده | همگام‌سازی ۱۰ کارمند</span>
+    <span id="roleBadge" class="role-tag">مدیر</span>
+  </div>
+</header>
+
+<nav class="no-print">
+<button class="active" onclick="showPage('home',this)">داشبورد</button>
+<button onclick="showPage('customers',this)">مشتریان</button>
+<button onclick="showPage('priorDebt',this)">قرض سابقه</button>
+<button onclick="showPage('products',this)">اجناس</button>
+<button onclick="showPage('materials',this)">مواد خام و پخته</button>
+<button onclick="showPage('sales',this)">فروش جدید</button>
+<button onclick="showPage('ledger',this)">دفترکل</button>
+<button onclick="showPage('invoices',this)">فاکتورها</button>
+<button onclick="showPage('accounting',this)">حسابداری</button>
+<button onclick="showPage('profitAccuracy',this)">مفاد و دقت حساب</button>
+<button onclick="showPage('expenses',this)">هزینه‌ها</button>
+<button onclick="showPage('reports',this)">گزارشات</button>
+<button onclick="showPage('settings',this)">تنظیمات</button>
+<button onclick="showPage('backup',this)">پشتیبان</button>
+</nav>
+
+<main>
+
+<section id="home" class="page active">
+<h3>داشبورد مالی</h3>
+<div class="grid">
+<div class="stat"><small>مجموع فروش</small><strong id="dSales">0</strong></div>
+<div class="stat"><small>مجموع دریافت</small><strong id="dPaid">0</strong></div>
+<div class="stat"><small>قرض مشتریان</small><strong id="dDebt">0</strong></div>
+<div class="stat"><small>سود ناخالص</small><strong id="dProfit">0</strong></div>
+<div class="stat"><small>هزینه‌ها</small><strong id="dExpenses">0</strong></div>
+<div class="stat"><small>سود خالص</small><strong id="dNet">0</strong></div>
+<div class="stat"><small>تعداد مشتریان</small><strong id="dCustomers">0</strong></div>
+<div class="stat"><small>تعداد اجناس</small><strong id="dProducts">0</strong></div>
+</div>
+<div class="card"><h3>آخرین فاکتورها</h3><div id="recentSales"></div></div>
+</section>
+
+<section id="customers" class="page">
+<h3>مدیریت مشتریان</h3>
+<div id="staffLockCustomers" class="lock-banner" style="display:none">حالت کارمند: امکان ویرایش یا حذف اطلاعات ثبت‌شده وجود ندارد؛ فقط ثبت مورد جدید مجاز است.</div>
+<div class="card">
+<input type="hidden" id="cId">
+<label>نام مشتری</label><input id="cName">
+<label>شماره تماس</label><input id="cPhone">
+<label>آدرس</label><input id="cAddress">
+<label>یادداشت</label><textarea id="cNote"></textarea>
+<button class="btn green" onclick="saveCustomer()">ذخیره مشتری</button>
+<button class="btn gray" onclick="clearCustomer()">پاک کردن فورم</button>
+</div>
+<input id="cSearch" placeholder="جستجوی مشتری..." oninput="renderCustomers()">
+<div class="card"><div id="customerList"></div></div>
+</section>
+
+<section id="priorDebt" class="page">
+<h3>مدیریت قرض سابقه</h3>
+<div class="notice">اگر کسی از قبل (پیش از شروع کار با این اپلیکیشن) قرض‌دار است، در این بخش ثبت کنید تا در حساب‌ها و دقت حساب منظور شود.</div>
+<div id="staffLockPriorDebt" class="lock-banner" style="display:none">حالت کارمند: امکان ویرایش یا حذف قرض‌های ثبت‌شده غیرفعال است.</div>
+<div class="card">
+<input type="hidden" id="pdId">
+<label>نام شخص بدهکار</label><input id="pdName">
+<label>شماره تماس</label><input id="pdPhone">
+<label>مبلغ قرض سابقه</label><input id="pdAmount" type="number" min="0" step="any">
+<label>مبلغ پرداخت‌شده از قرض سابقه</label><input id="pdPaid" type="number" min="0" step="any" value="0">
+<label>تاریخ</label><input id="pdDate" type="date">
+<label>توضیحات</label><input id="pdNote">
+<button class="btn green" onclick="savePriorDebt()">ذخیره قرض سابقه</button>
+<button class="btn gray" onclick="clearPriorDebt()">پاک کردن فورم</button>
+</div>
+<div class="card"><div id="priorDebtList"></div></div>
+</section>
+
+<section id="products" class="page">
+<h3>مدیریت اجناس و انبار</h3>
+<div id="staffLockProducts" class="lock-banner" style="display:none">حالت کارمند: امکان ویرایش یا حذف اجناس ثبت‌شده وجود ندارد.</div>
+<div class="card">
+<input type="hidden" id="pId">
+<label>نام جنس</label><input id="pName">
+<label>دسته‌بندی</label><input id="pCategory">
+<label>قیمت خرید</label><input id="pBuy" type="number" min="0">
+<label>قیمت فروش</label><input id="pSell" type="number" min="0">
+<label>موجودی</label><input id="pStock" type="number" min="0">
+<button class="btn green" onclick="saveProduct()">ذخیره جنس</button>
+<button class="btn gray" onclick="clearProduct()">پاک کردن فورم</button>
+</div>
+<input id="pSearch" placeholder="جستجوی جنس..." oninput="renderProducts()">
+<div class="card"><div id="productList"></div></div>
+</section>
+
+<section id="materials" class="page">
+<h3>مواد خام و پخته فعلی و قبلی (وسایل و ماشینری)</h3>
+<div id="staffLockMaterials" class="lock-banner" style="display:none">حالت کارمند: امکان ویرایش یا حذف موارد ثبت‌شده وجود ندارد.</div>
+<div class="card">
+<input type="hidden" id="mId">
+<label>دوره</label>
+<select id="mPeriod">
+<option value="current">فعلی</option>
+<option value="previous">قبلی</option>
+</select>
+<label>نوع مورد</label>
+<select id="mKind">
+<option value="مواد خام">مواد خام</option>
+<option value="مواد پخته">مواد پخته</option>
+<option value="وسایل">وسایل</option>
+<option value="ماشینری">ماشینری</option>
+</select>
+<label>نام ماده / وسیله / ماشینری</label><input id="mName">
+<label>مقدار / تعداد</label><input id="mQty" type="number" min="0" step="any" value="1">
+<label>واحد</label><input id="mUnit" placeholder="مثلاً: کیلو، عدد، بسته">
+<label>قیمت فی واحد</label><input id="mPrice" type="number" min="0" step="any">
+<label>تاریخ</label><input id="mDate" type="date">
+<button class="btn green" onclick="saveMaterial()">ذخیره مورد</button>
+<button class="btn gray" onclick="clearMaterial()">پاک کردن فورم</button>
+</div>
+<div class="card">
+<div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px">
+<div>
+<strong>فهرست مواد و ماشینری</strong>
+<span id="matSelBadge" class="badge b-cur">۰ / ۲۰ انتخاب‌شده</span>
+</div>
+<div class="actions">
+<select id="mFilter" onchange="renderMaterials()" style="width:auto;margin:0;padding:6px">
+<option value="all">همه (فعلی و قبلی)</option>
+<option value="current">فقط فعلی</option>
+<option value="previous">فقط قبلی</option>
+</select>
+<button class="btn orange" onclick="exportMaterialsPhotoInvoice()">ارسال و مشاهده به شکل عکس فاکتور (حداکثر ۲۰)</button>
+</div>
+</div>
+<div class="grid" style="margin-top:10px">
+<div class="stat"><small>مجموع فعلی</small><strong id="mCurSum">0</strong></div>
+<div class="stat"><small>مجموع قبلی</small><strong id="mPrevSum">0</strong></div>
+</div>
+<div id="materialList"></div>
+</div>
+</section>
+
+<section id="sales" class="page">
+<h3 id="salePageTitle">ثبت فروش جدید</h3>
+<div id="editSaleNotice" class="notice" style="display:none"></div>
+<div class="card">
+<label>انتخاب مشتری</label><select id="saleCustomer"></select>
+<label>تاریخ فروش</label><input type="date" id="saleDate">
+<hr>
+<label>دسته‌بندی جنس</label><select id="saleCategory" onchange="filterSaleProducts()"><option value="">همه دسته‌ها</option></select>
+<label>انتخاب جنس</label><select id="saleProduct" onchange="syncSaleDefaultPrice()"></select>
+<label>قیمت واحد (پیش‌فرض از بخش اجناس - قابل تغییر)</label><input type="number" id="salePrice" min="0" step="any">
+<label>تعداد</label><input type="number" id="saleQty" min="1" value="1">
+<button class="btn" onclick="addSaleItem()">افزودن جنس</button>
+<div id="saleItems"></div>
+<hr>
+<label>تخفیف</label><input type="number" id="saleDiscount" min="0" value="0" oninput="renderSaleItems()">
+<label>مبلغ پرداخت‌شده</label><input id="salePaid" min="0" value="0">
+<div class="total" id="saleTotal">مجموع: 0</div>
+<button id="completeSaleBtn" class="btn green" onclick="completeSale()">ثبت فروش و صدور فاکتور</button>
+<button id="cancelEditSaleBtn" class="btn gray" style="display:none" onclick="cancelEditSale()">انصراف از اصلاح</button>
+</div>
+</section>
+
+<section id="ledger" class="page">
+<h3>دفترکل مشتریان</h3>
+<div id="staffLockLedger" class="lock-banner" style="display:none">حالت کارمند: امکان حذف پرداخت‌های ثبت‌شده وجود ندارد؛ فقط ثبت پرداخت جدید مجاز است.</div>
+<div class="card">
+<label>انتخاب مشتری</label><select id="ledgerCustomer" onchange="renderLedger()"></select>
+<div id="ledgerSummary"></div>
+</div>
+<div class="card">
+<h3>ثبت پرداخت</h3>
+<label>مبلغ پرداخت</label><input id="paymentAmount" type="number" min="0">
+<label>تاریخ</label><input id="paymentDate" type="date">
+<label>توضیحات</label><input id="paymentNote">
+<button class="btn green" onclick="addCustomerPayment()">ثبت پرداخت</button>
+</div>
+<div class="card"><div id="ledgerList"></div></div>
+</section>
+
+<section id="invoices" class="page">
+<h3>فاکتورها</h3>
+<div id="staffLockInvoices" class="lock-banner" style="display:none">حالت کارمند: امکان اصلاح یا حذف فاکتورهای صادرشده وجود ندارد.</div>
+<input id="iSearch" placeholder="جستجوی فاکتور یا مشتری..." oninput="renderInvoices()">
+<div class="card"><div id="invoiceList"></div></div>
+</section>
+
+<section id="accounting" class="page">
+<h3>حسابداری عمومی</h3>
+<div class="grid">
+<div class="stat"><small>فروش</small><strong id="aSales">0</strong></div>
+<div class="stat"><small>دریافت</small><strong id="aPaid">0</strong></div>
+<div class="stat"><small>باقی‌داری</small><strong id="aDebt">0</strong></div>
+<div class="stat"><small>سود خالص</small><strong id="aNet">0</strong></div>
+</div>
+<div id="accountingDetails"></div>
+</section>
+
+<section id="profitAccuracy" class="page">
+<h3>مفاد و دقت حساب</h3>
+<div id="staffLockFinance" class="lock-banner" style="display:none">حالت کارمند: مقادیر مالی دوره فقط توسط مدیر قابل تغییر است.</div>
+<div class="card">
+<h3>مقادیر نقد و قرض دوره</h3>
+<div class="grid">
+<div><label>پول نقد فعلی</label><input id="faCashCur" type="number" step="any" oninput="saveFinanceVars()"></div>
+<div><label>نقد قبلی / نقد سابقه</label><input id="faCashPrev" type="number" step="any" oninput="saveFinanceVars()"></div>
+<div><label>قرض قبلی</label><input id="faDebtPrev" type="number" step="any" oninput="saveFinanceVars()"></div>
+<div><label>قرض فعلی (قابل تکمیل/اصلاح)</label><input id="faDebtCurOverride" type="number" step="any" oninput="saveFinanceVars()"></div>
+</div>
+</div>
+
+<div class="card">
+<h3>بخش مفاد</h3>
+<p style="font-size:12px;color:#556">فرمول: (قرض فعلی + مواد خام و پخته فعلی + پول نقد فعلی) − (قرض قبلی + مواد خام و پخته قبلی + نقد قبلی)</p>
+<div id="profitFormulaLines"></div>
+<div id="profitFormulaResult" class="res-box res-ok">مفاد: 0</div>
+</div>
+
+<div class="card">
+<h3>بخش دقت حساب</h3>
+<p style="font-size:12px;color:#556">فرمول: (فروشات + قرض سابقه + نقد سابقه) − (هزینه‌ها + قرض فعلی + نقد فعلی)</p>
+<div id="accuracyFormulaLines"></div>
+<div id="accuracyFormulaResult" class="res-box res-info">دقت حساب: 0</div>
+<div style="margin-top:10px">
+<button class="btn purple" onclick="exportProfitAccuracyImage()">ساخت عکس گزارش مفاد و دقت حساب</button>
+</div>
+</div>
+</section>
+
+<section id="expenses" class="page">
+<h3>مدیریت هزینه‌ها</h3>
+<div id="staffLockExpenses" class="lock-banner" style="display:none">حالت کارمند: امکان ویرایش یا حذف هزینه‌های ثبت‌شده وجود ندارد؛ فقط ثبت هزینه جدید و ساخت رسید/فاکتور مجاز است.</div>
+<div class="card">
+<input type="hidden" id="eId">
+<label>عنوان هزینه</label><input id="eName">
+<label>مبلغ</label><input id="eAmount" type="number" min="0">
+<label>دسته‌بندی</label><input id="eCategory">
+<label>تاریخ</label><input id="eDate" type="date">
+<button class="btn green" onclick="saveExpense()">ثبت هزینه</button>
+</div>
+<div class="card">
+<div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:8px">
+<div>
+<strong>لیست هزینه‌ها و رسیدها</strong>
+<span id="expSelBadge" class="badge b-cur">۰ / ۲۰ انتخاب‌شده</span>
+</div>
+<div class="actions">
+<button class="btn small" onclick="selectTop20Expenses()">انتخاب تا ۲۰ مورد</button>
+<button class="btn small gray" onclick="clearSelectedExpenses()">لغو انتخاب</button>
+<button class="btn orange" onclick="exportSelectedExpensesPhoto()">ارسال و مشاهده هزینه‌ها در یک عکس فاکتور (حداکثر ۲۰)</button>
+</div>
+</div>
+<div id="expenseList"></div>
+</div>
+</section>
+
+<section id="reports" class="page">
+<h3>گزارشات مالی</h3>
+<div class="card">
+<label>از تاریخ</label><input type="date" id="rFrom">
+<label>تا تاریخ</label><input type="date" id="rTo">
+<button class="btn" onclick="renderReports()">نمایش گزارش</button>
+<div id="reportResult"></div>
+</div>
+<div class="card"><h3>گزارش ماهانه</h3><div id="monthlyReport"></div></div>
+</section>
+
+<section id="settings" class="page">
+<h3>تنظیمات شرکت</h3>
+<div id="staffLockSettings" class="lock-banner" style="display:none">حالت کارمند: تغییر تنظیمات شرکت، نقش کاربری و کد تیم توسط مدیر قفل شده است.</div>
+<div class="card">
+<label>نام شرکت</label><input id="sCompany">
+<label>شماره تماس</label><input id="sPhone">
+<label>آدرس</label><input id="sAddress">
+<label>شعار شرکت</label><input id="sSlogan">
+<label>واحد پول</label>
+<select id="sCurrency">
+<option value="AFN">افغانی AFN</option>
+<option value="USD">دالر USD</option>
+<option value="EUR">یورو EUR</option>
+<option value="PKR">کلدار PKR</option>
+</select>
+<label>پیشوند فاکتور</label><input id="sPrefix">
+<label>شماره بعدی فاکتور</label><input id="sNext" type="number" min="1">
+<label>پیشوند رسید</label><input id="sRecPrefix">
+<label>شماره بعدی رسید</label><input id="sRecNext" type="number" min="1">
+<button id="saveSettingsBtn" class="btn green" onclick="saveSettings()">ذخیره تنظیمات</button>
+</div>
+
+<div class="card">
+<h3>همگام‌سازی آفلاین / آنلاین (شما + ۱۰ کارمند)</h3>
+<div class="notice">گوشی شما به‌صورت آفلاین کار می‌کند و مرکز داده است؛ هرگاه شما و کارمندان به اینترنت وصل شوید، آدرس رایگان همگام‌سازی (مانند Firebase Realtime Database) اطلاعات را بین شما و ۱۰ کارمند منتقل می‌کند.</div>
+<label>نقش این دستگاه</label>
+<select id="sDeviceRole">
+<option value="admin">مدیر (گوشی اصلی / سرور داده شما)</option>
+<option value="staff">کارمند (فقط ثبت و مشاهده - بدون ویرایش/حذف)</option>
+</select>
+<label>نام کاربر / کارمند</label><input id="sDeviceUser" placeholder="مثلاً: مدیر یا کارمند ۱">
+<label>آدرس همگام‌سازی آنلاین (Firebase DB URL)</label><input id="sSyncEndpoint" placeholder="https://your-project-default-rtdb.firebaseio.com">
+<label>کد تیم (برای ۱۰ کارمند)</label><input id="sTeamCode" placeholder="RBC-10-STAFF">
+<button id="saveTeamSyncBtn" class="btn green" onclick="saveTeamSyncConfig()">ذخیره تنظیمات تیم</button>
+<button class="btn" onclick="syncTeamData(true)">همگام‌سازی اکنون</button>
+</div>
+</section>
+
+<section id="backup" class="page">
+<h3>پشتیبان‌گیری و بازیابی</h3>
+<div class="card">
+<p>از اطلاعات برنامه نسخه پشتیبان تهیه کنید.</p>
+<button class="btn" onclick="downloadBackup()">دریافت نسخه پشتیبان</button>
+<div id="restoreSection">
+<label>بازیابی اطلاعات (فقط مدیر)</label>
+<input type="file" id="backupFile" accept=".json">
+<button class="btn green" onclick="restoreBackup()">بازیابی نسخه پشتیبان</button>
+</div>
+</div>
+</section>
+
+<section id="invoicePrint" class="page"></section>
+<section id="receiptPrint" class="page"></section>
+
+</main>
+
+<div id="photoInvoiceModal" class="img-modal no-print">
+  <div class="img-modal-box">
+    <div style="display:flex;justify-content:space-between;align-items:center">
+      <strong id="photoInvoiceTitle">عکس فاکتور RBC Company</strong>
+      <button class="btn red small" onclick="closePhotoInvoiceModal()">بستن</button>
+    </div>
+    <img id="photoInvoicePreview" alt="Photo Invoice Preview">
+    <div style="margin-top:12px;display:flex;gap:8px;flex-wrap:wrap">
+      <button class="btn green" onclick="sharePhotoInvoice()">ارسال در واتساپ / اشتراک‌گذاری</button>
+      <button class="btn" onclick="savePhotoInvoiceToGallery()">ذخیره در گالری</button>
+    </div>
+  </div>
+</div>
+
+<footer>
+RBC Company | با هم برای آینده بهتر — TOGETHER FOR A BETTER FUTURE
+</footer>
+
+<script>
+const KEY='RBC_COMPANY_DATA_V1';
+const BRAND_LOGO='data:image/png;base64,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';
+
+function initialDB(){
+ return {
+  customers:[],products:[],sales:[],payments:[],expenses:[],
+  priorDebts:[],materials:[],
+  financeVars:{cashCur:0,cashPrev:0,debtPrev:0,debtCurOverride:null},
+  settings:{
+   company_name:'RBC Company',
+   company_phone:'0702055715',
+   company_address:'کابل‌تاور، کابل، افغانستان',
+   company_slogan:'TOGETHER FOR A BETTER FUTURE',
+   currency:'AFN',
+   invoice_prefix:'RBC-',
+   next_invoice_number:1,
+   receipt_prefix:'REC-',
+   next_receipt_number:1,
+   role:'admin',
+   user_name:'مدیر (سرور اصلی)',
+   sync_url:'',
+   team_code:'RBC-TEAM-10'
+  }
+ };
+}
+
+function loadDB(){
+ try{
+  let d=JSON.parse(localStorage.getItem(KEY));
+  if(!d||typeof d!=='object')return initialDB();
+  let b=initialDB();
+  return {...b,...d,
+   customers:Array.isArray(d.customers)?d.customers:[],
+   products:Array.isArray(d.products)?d.products:[],
+   sales:Array.isArray(d.sales)?d.sales:[],
+   payments:Array.isArray(d.payments)?d.payments:[],
+   expenses:Array.isArray(d.expenses)?d.expenses:[],
+   priorDebts:Array.isArray(d.priorDebts)?d.priorDebts:[],
+   materials:Array.isArray(d.materials)?d.materials:[],
+   financeVars:{...b.financeVars,...(d.financeVars||{})},
+   settings:{...b.settings,...(d.settings||{})}
+  };
+ }catch(e){return initialDB();}
+}
+
+let db=loadDB();
+let cart=[];
+let currentInvoiceId=null;
+let currentReceiptId=null;
+let editingSaleId=null;
+let editingSaleBackup=null;
+let selectedExpenseSet=new Set();
+let selectedMaterialSet=new Set();
+let customPhotoDataUrl='';
+let customPhotoFilename='RBC-Photo-Invoice.png';
+
+function isAdmin(){
+ return (db.settings && db.settings.role) !== 'staff';
+}
+
+function requireAdmin(msg='این عملیات فقط برای مدیر مجاز است و کارمندان اجازه ویرایش یا حذف ندارند.'){
+ if(!isAdmin()){
+  alert(msg);
+  return false;
+ }
+ return true;
+}
+
+function applyRolePermissionsUI(){
+ const admin=isAdmin();
+ if($('roleBadge'))$('roleBadge').textContent=admin?'مدیر':'کارمند (بدون ویرایش/حذف)';
+ const lockIds=[
+  'staffLockCustomers','staffLockPriorDebt','staffLockProducts',
+  'staffLockMaterials','staffLockLedger','staffLockInvoices',
+  'staffLockFinance','staffLockExpenses','staffLockSettings'
+ ];
+ lockIds.forEach(id=>{
+  if($(id))$(id).style.display=admin?'none':'block';
+ });
+ if($('restoreSection'))$('restoreSection').style.display=admin?'block':'none';
+ ['faCashCur','faCashPrev','faDebtPrev','faDebtCurOverride'].forEach(id=>{
+  if($(id))$(id).disabled=!admin;
+ });
+ ['sCompany','sPhone','sAddress','sSlogan','sCurrency','sPrefix','sNext','sRecPrefix','sRecNext','sDeviceRole','sSyncEndpoint','sTeamCode'].forEach(id=>{
+  if($(id))$(id).disabled=!admin;
+ });
+ if($('saveSettingsBtn'))$('saveSettingsBtn').style.display=admin?'inline-block':'none';
+ if($('saveTeamSyncBtn'))$('saveTeamSyncBtn').style.display=admin?'inline-block':'none';
+}
+
+function save(autoSync=true){
+ localStorage.setItem(KEY,JSON.stringify(db));
+ updateHeaderBranding();
+ applyRolePermissionsUI();
+ if(autoSync && navigator.onLine && db.settings.sync_url){
+  syncTeamData(false);
+ }
+}
+
+function $(id){return document.getElementById(id);}
+function num(v){return Math.max(0,Number(v)||0);}
+function snum(v){return Number(v)||0;}
+function uid(){return Date.now().toString(36)+Math.random().toString(36).slice(2,7);}
+function today(){
+ let d=new Date();
+ return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+}
+function money(v){return snum(v).toLocaleString('en-US')+' '+(db.settings.currency||'AFN');}
+function esc(s){
+ return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+}
+
+function updateHeaderBranding(){
+ if($('headerName'))$('headerName').textContent=db.settings.company_name||'RBC Company';
+ if($('headerSlogan'))$('headerSlogan').textContent=(db.settings.company_slogan||'TOGETHER FOR A BETTER FUTURE')+' | سیستم مدیریت فروش و حسابداری';
+ const dot=$('syncDot'), lbl=$('syncLabel');
+ if(dot && lbl){
+  if(navigator.onLine){
+   dot.classList.remove('off');
+   lbl.textContent=db.settings.sync_url?'آنلاین | همگام‌سازی آماده (۱۰ کارمند)':'آنلاین | ذخیره محلی روی گوشی شما';
+  }else{
+   dot.classList.add('off');
+   lbl.textContent='آفلاین | ذخیره روی گوشی شما';
+  }
+ }
+ applyRolePermissionsUI();
+}
+window.addEventListener('online',()=>{updateHeaderBranding();if(db.settings.sync_url)syncTeamData(false);});
+window.addEventListener('offline',updateHeaderBranding);
+
+function showPage(id,btn){
+ document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+ $(id).classList.add('active');
+ document.querySelectorAll('nav button').forEach(b=>b.classList.remove('active'));
+ if(btn)btn.classList.add('active');
+
+ if(id==='home')renderDashboard();
+ if(id==='customers')renderCustomers();
+ if(id==='priorDebt'){if(!$('pdDate').value)$('pdDate').value=today();renderPriorDebts();}
+ if(id==='products')renderProducts();
+ if(id==='materials'){if(!$('mDate').value)$('mDate').value=today();renderMaterials();}
+ if(id==='sales')prepareSale();
+ if(id==='ledger')prepareLedger();
+ if(id==='invoices')renderInvoices();
+ if(id==='accounting')renderAccounting();
+ if(id==='profitAccuracy')renderProfitAccuracy();
+ if(id==='expenses'){if(!$('eDate').value)$('eDate').value=today();renderExpenses();}
+ if(id==='reports'){
+  if(!$('rFrom').value)$('rFrom').value=today().slice(0,8)+'01';
+  if(!$('rTo').value)$('rTo').value=today();
+  renderReports();
+ }
+ if(id==='settings')loadSettings();
+ applyRolePermissionsUI();
+}
+
+function customerName(id){return db.customers.find(x=>x.id===id)?.name||'مشتری حذف‌شده';}
+function customerSales(id){return db.sales.filter(s=>s.customerId===id).reduce((a,s)=>a+num(s.total),0);}
+function customerPayments(id){return db.payments.filter(p=>p.customerId===id).reduce((a,p)=>a+num(p.amount),0);}
+function customerBalance(id){
+ return customerSales(id)-
+  db.sales.filter(s=>s.customerId===id).reduce((a,s)=>a+num(s.paid),0)-
+  customerPayments(id);
+}
+function priorDebtOriginalTotal(){return db.priorDebts.reduce((a,d)=>a+num(d.amount),0);}
+function priorDebtRemainingTotal(){return db.priorDebts.reduce((a,d)=>a+Math.max(0,num(d.amount)-num(d.paid)),0);}
+function totalSales(){return db.sales.reduce((a,s)=>a+num(s.total),0);}
+function totalPaid(){return db.sales.reduce((a,s)=>a+num(s.paid),0)+db.payments.reduce((a,p)=>a+num(p.amount),0)+db.priorDebts.reduce((a,d)=>a+num(d.paid),0);}
+function totalDebt(){return db.customers.reduce((a,c)=>a+Math.max(0,customerBalance(c.id)),0)+priorDebtRemainingTotal();}
+function totalExpenses(){return db.expenses.reduce((a,e)=>a+num(e.amount),0);}
+function grossProfit(){return db.sales.reduce((a,s)=>a+num(s.totalBeforeDiscount)-num(s.costTotal),0);}
+function netProfit(){return grossProfit()-totalExpenses();}
+function materialsSum(period){
+ return db.materials.filter(m=>m.period===period).reduce((a,m)=>a+(num(m.qty)*num(m.price)),0);
+}
+
+function getCurrentDebtForFormula(){
+ if(db.financeVars && db.financeVars.debtCurOverride !== null && db.financeVars.debtCurOverride !== '' && !Number.isNaN(Number(db.financeVars.debtCurOverride))){
+  return snum(db.financeVars.debtCurOverride);
+ }
+ return totalDebt();
+}
+
+function computeProfitFormula(){
+ const debtCur = getCurrentDebtForFormula();
+ const matCur = materialsSum('current');
+ const cashCur = snum(db.financeVars?.cashCur);
+ const debtPrev = snum(db.financeVars?.debtPrev);
+ const matPrev = materialsSum('previous');
+ const cashPrev = snum(db.financeVars?.cashPrev);
+ const curPart = debtCur + matCur + cashCur;
+ const prevPart = debtPrev + matPrev + cashPrev;
+ return {debtCur, matCur, cashCur, debtPrev, matPrev, cashPrev, curPart, prevPart, value: curPart - prevPart};
+}
+
+function computeAccuracyFormula(){
+ const salesVal = totalSales();
+ const priorDebtVal = priorDebtOriginalTotal();
+ const cashPrevVal = snum(db.financeVars?.cashPrev);
+ const expVal = totalExpenses();
+ const debtCurVal = getCurrentDebtForFormula();
+ const cashCurVal = snum(db.financeVars?.cashCur);
+ const leftPart = salesVal + priorDebtVal + cashPrevVal;
+ const rightPart = expVal + debtCurVal + cashCurVal;
+ return {salesVal, priorDebtVal, cashPrevVal, expVal, debtCurVal, cashCurVal, leftPart, rightPart, value: leftPart - rightPart};
+}
+
+function table(headers,rows){
+ return '<div class="table-wrap"><table><thead><tr>'+
+  headers.map(x=>'<th>'+x+'</th>').join('')+
+  '</tr></thead><tbody>'+
+  rows.map(r=>'<tr>'+r.map(x=>'<td>'+x+'</td>').join('')+'</tr>').join('')+
+  '</tbody></table></div>';
+}
+
+/* DASHBOARD */
+function renderDashboard(){
+ updateHeaderBranding();
+ $('dSales').textContent=money(totalSales());
+ $('dPaid').textContent=money(totalPaid());
+ $('dDebt').textContent=money(totalDebt());
+ $('dProfit').textContent=money(grossProfit());
+ $('dExpenses').textContent=money(totalExpenses());
+ $('dNet').textContent=money(netProfit());
+ $('dCustomers').textContent=db.customers.length;
+ $('dProducts').textContent=db.products.length;
+
+ let list=[...db.sales].sort((a,b)=>b.createdAt-a.createdAt).slice(0,5);
+ $('recentSales').innerHTML=list.length?table(
+  ['فاکتور','مشتری','تاریخ','مبلغ'],
+  list.map(s=>[esc(s.invoiceNo),esc(customerName(s.customerId)),esc(s.date),money(s.total)])
+ ):'<div class="empty">هنوز فاکتوری ثبت نشده است.</div>';
+}
+
+/* CUSTOMERS */
+function clearCustomer(){['cId','cName','cPhone','cAddress','cNote'].forEach(x=>$(x).value='');}
+
+function saveCustomer(){
+ let name=$('cName').value.trim();
+ if(!name)return alert('نام مشتری را وارد کنید.');
+ let id=$('cId').value;
+ if(id && !requireAdmin('کارمندان نمی‌توانند اطلاعات مشتری ثبت‌شده را ویرایش کنند.'))return;
+ let obj={
+  id:id||uid(),
+  name,
+  phone:$('cPhone').value.trim(),
+  address:$('cAddress').value.trim(),
+  note:$('cNote').value.trim(),
+  createdBy:db.settings.user_name||'کاربر',
+  updatedAt:Date.now()
+ };
+ if(id){
+  let i=db.customers.findIndex(x=>x.id===id);
+  if(i>=0)db.customers[i]=obj;
+ }else{db.customers.push(obj);}
+ save();clearCustomer();renderCustomers();refreshSelectors();
+ alert('مشتری ذخیره شد.');
+}
+
+function editCustomer(id){
+ if(!requireAdmin())return;
+ let c=db.customers.find(x=>x.id===id);
+ if(!c)return;
+ $('cId').value=c.id;$('cName').value=c.name;$('cPhone').value=c.phone||'';$('cAddress').value=c.address||'';$('cNote').value=c.note||'';
+ window.scrollTo(0,0);
+}
+
+function deleteCustomer(id){
+ if(!requireAdmin())return;
+ if(db.sales.some(s=>s.customerId===id)||db.payments.some(p=>p.customerId===id))
+  return alert('این مشتری سابقه مالی دارد و قابل حذف نیست.');
+ if(confirm('مشتری حذف شود؟')){
+  db.customers=db.customers.filter(c=>c.id!==id);
+  save();renderCustomers();refreshSelectors();
+ }
+}
+
+function renderCustomers(){
+ let q=$('cSearch').value.trim().toLowerCase();
+ let list=db.customers.filter(c=>(c.name+' '+c.phone).toLowerCase().includes(q));
+ const admin=isAdmin();
+ $('customerList').innerHTML=list.length?table(
+  ['نام','تماس','مجموع خرید','باقی‌داری','عملیات'],
+  list.map(c=>[
+   esc(c.name),esc(c.phone),money(customerSales(c.id)),money(customerBalance(c.id)),
+   admin
+    ? '<div class="actions"><button class="btn small" onclick="editCustomer(\''+c.id+'\')">ویرایش</button><button class="btn red small" onclick="deleteCustomer(\''+c.id+'\')">حذف</button></div>'
+    : '<span style="color:#68778a;font-size:11px">قفل‌شده (فقط مدیر)</span>'
+  ])
+ ):'<div class="empty">مشتری یافت نشد.</div>';
+}
+
+/* PRIOR DEBT */
+function clearPriorDebt(){
+ ['pdId','pdName','pdPhone','pdAmount','pdNote'].forEach(x=>$(x).value='');
+ $('pdPaid').value='0';
+ $('pdDate').value=today();
+}
+
+function savePriorDebt(){
+ let name=$('pdName').value.trim();
+ let amount=num($('pdAmount').value);
+ if(!name||amount<=0)return alert('نام شخص و مبلغ قرض سابقه را وارد کنید.');
+ let id=$('pdId').value;
+ if(id && !requireAdmin('کارمندان نمی‌توانند قرض سابقه ثبت‌شده را ویرایش کنند.'))return;
+ let obj={
+  id:id||uid(),
+  name,
+  phone:$('pdPhone').value.trim(),
+  amount,
+  paid:num($('pdPaid').value),
+  date:$('pdDate').value||today(),
+  note:$('pdNote').value.trim(),
+  createdBy:db.settings.user_name||'کاربر',
+  updatedAt:Date.now()
+ };
+ if(id){
+  let i=db.priorDebts.findIndex(x=>x.id===id);
+  if(i>=0)db.priorDebts[i]=obj;
+ }else{
+  db.priorDebts.push(obj);
+ }
+ save();clearPriorDebt();renderPriorDebts();renderAll();
+ alert('قرض سابقه ذخیره شد.');
+}
+
+function editPriorDebt(id){
+ if(!requireAdmin())return;
+ let d=db.priorDebts.find(x=>x.id===id);
+ if(!d)return;
+ $('pdId').value=d.id;$('pdName').value=d.name;$('pdPhone').value=d.phone||'';
+ $('pdAmount').value=d.amount;$('pdPaid').value=d.paid||0;
+ $('pdDate').value=d.date||today();$('pdNote').value=d.note||'';
+ window.scrollTo(0,0);
+}
+
+function deletePriorDebt(id){
+ if(!requireAdmin())return;
+ if(!confirm('این قرض سابقه حذف شود؟'))return;
+ db.priorDebts=db.priorDebts.filter(x=>x.id!==id);
+ save();renderPriorDebts();renderAll();
+}
+
+function renderPriorDebts(){
+ const admin=isAdmin();
+ $('priorDebtList').innerHTML=db.priorDebts.length?table(
+  ['نام شخص','تماس','قرض سابقه','پرداخت‌شده','باقی‌مانده','تاریخ','عملیات'],
+  db.priorDebts.map(d=>{
+   let rem=Math.max(0,num(d.amount)-num(d.paid));
+   return [
+    esc(d.name)+(d.note?'<br><small style="color:#68778a">'+esc(d.note)+'</small>':''),
+    esc(d.phone||''),
+    money(d.amount),
+    money(d.paid),
+    '<strong>'+money(rem)+'</strong>',
+    esc(d.date||''),
+    admin
+     ? '<div class="actions"><button class="btn small" onclick="editPriorDebt(\''+d.id+'\')">ویرایش</button><button class="btn red small" onclick="deletePriorDebt(\''+d.id+'\')">حذف</button></div>'
+     : '<span style="color:#68778a;font-size:11px">قفل‌شده (فقط مدیر)</span>'
+   ];
+  })
+ ):'<div class="empty">هنوز قرض سابقه‌ای ثبت نشده است.</div>';
+}
+
+/* PRODUCTS */
+function clearProduct(){['pId','pName','pCategory','pBuy','pSell','pStock'].forEach(x=>$(x).value='');}
+
+function saveProduct(){
+ let name=$('pName').value.trim();
+ if(!name)return alert('نام جنس را وارد کنید.');
+ let id=$('pId').value;
+ if(id && !requireAdmin('کارمندان نمی‌توانند اطلاعات اجناس ثبت‌شده را ویرایش کنند.'))return;
+ let obj={
+  id:id||uid(),
+  name,
+  category:$('pCategory').value.trim(),
+  buy:num($('pBuy').value),
+  sell:num($('pSell').value),
+  stock:num($('pStock').value),
+  createdBy:db.settings.user_name||'کاربر',
+  updatedAt:Date.now()
+ };
+ if(id){
+  let i=db.products.findIndex(x=>x.id===id);
+  if(i>=0)db.products[i]=obj;
+ }else{db.products.push(obj);}
+ save();clearProduct();renderProducts();refreshSelectors();
+ alert('جنس ذخیره شد.');
+}
+
+function editProduct(id){
+ if(!requireAdmin())return;
+ let p=db.products.find(x=>x.id===id);
+ if(!p)return;
+ $('pId').value=p.id;$('pName').value=p.name;$('pCategory').value=p.category||'';$('pBuy').value=p.buy;$('pSell').value=p.sell;$('pStock').value=p.stock;
+ window.scrollTo(0,0);
+}
+
+function deleteProduct(id){
+ if(!requireAdmin())return;
+ if(db.sales.some(s=>s.items.some(i=>i.productId===id)))
+  return alert('این جنس در فاکتورها استفاده شده و قابل حذف نیست.');
+ if(confirm('این جنس حذف شود؟')){
+  db.products=db.products.filter(p=>p.id!==id);
+  save();renderProducts();refreshSelectors();
+ }
+}
+
+function renderProducts(){
+ let q=$('pSearch').value.trim().toLowerCase();
+ let list=db.products.filter(p=>(p.name+' '+(p.category||'')).toLowerCase().includes(q));
+ const admin=isAdmin();
+ $('productList').innerHTML=list.length?table(
+  ['جنس','دسته‌بندی','خرید','فروش','موجودی','عملیات'],
+  list.map(p=>[
+   esc(p.name),esc(p.category),money(p.buy),money(p.sell),p.stock,
+   admin
+    ? '<div class="actions"><button class="btn small" onclick="editProduct(\''+p.id+'\')">ویرایش</button><button class="btn red small" onclick="deleteProduct(\''+p.id+'\')">حذف</button></div>'
+    : '<span style="color:#68778a;font-size:11px">قفل‌شده (فقط مدیر)</span>'
+  ])
+ ):'<div class="empty">جنس یافت نشد.</div>';
+}
+
+/* MATERIALS */
+function clearMaterial(){
+ ['mId','mName','mUnit','mPrice'].forEach(x=>$(x).value='');
+ $('mQty').value='1';
+ $('mDate').value=today();
+}
+
+function saveMaterial(){
+ let name=$('mName').value.trim();
+ let qty=num($('mQty').value);
+ let price=num($('mPrice').value);
+ if(!name)return alert('نام ماده، وسیله یا ماشینری را وارد کنید.');
+ let id=$('mId').value;
+ if(id && !requireAdmin('کارمندان نمی‌توانند موارد ثبت‌شده مواد خام و پخته را ویرایش کنند.'))return;
+ let obj={
+  id:id||uid(),
+  period:$('mPeriod').value,
+  kind:$('mKind').value,
+  name,
+  qty,
+  unit:$('mUnit').value.trim()||'عدد',
+  price,
+  date:$('mDate').value||today(),
+  createdBy:db.settings.user_name||'کاربر',
+  updatedAt:Date.now()
+ };
+ if(id){
+  let i=db.materials.findIndex(x=>x.id===id);
+  if(i>=0)db.materials[i]=obj;
+ }else{
+  db.materials.push(obj);
+ }
+ save();clearMaterial();renderMaterials();
+ alert('مورد در لیست مواد خام و پخته ذخیره شد.');
+}
+
+function editMaterial(id){
+ if(!requireAdmin())return;
+ let m=db.materials.find(x=>x.id===id);
+ if(!m)return;
+ $('mId').value=m.id;$('mPeriod').value=m.period;$('mKind').value=m.kind;
+ $('mName').value=m.name;$('mQty').value=m.qty;$('mUnit').value=m.unit||'';
+ $('mPrice').value=m.price;$('mDate').value=m.date||today();
+ window.scrollTo(0,0);
+}
+
+function deleteMaterial(id){
+ if(!requireAdmin())return;
+ if(!confirm('این مورد حذف شود؟'))return;
+ db.materials=db.materials.filter(x=>x.id!==id);
+ selectedMaterialSet.delete(id);
+ save();renderMaterials();
+}
+
+function toggleMaterialSelect(id,el){
+ if(el.checked){
+  if(selectedMaterialSet.size>=20){
+   el.checked=false;
+   return alert('در هر عکس فاکتور حداکثر ۲۰ مورد می‌تواند قرار بگیرد.');
+  }
+  selectedMaterialSet.add(id);
+ }else{
+  selectedMaterialSet.delete(id);
+ }
+ if($('matSelBadge'))$('matSelBadge').textContent=selectedMaterialSet.size+' / ۲۰ انتخاب‌شده';
+}
+
+function renderMaterials(){
+ if($('mCurSum'))$('mCurSum').textContent=money(materialsSum('current'));
+ if($('mPrevSum'))$('mPrevSum').textContent=money(materialsSum('previous'));
+ if($('matSelBadge'))$('matSelBadge').textContent=selectedMaterialSet.size+' / ۲۰ انتخاب‌شده';
+ let f=$('mFilter')?$('mFilter').value:'all';
+ let list=db.materials.filter(m=>f==='all'||m.period===f);
+ const admin=isAdmin();
+ $('materialList').innerHTML=list.length?table(
+  ['انتخاب','دوره','نوع','نام','مقدار','قیمت واحد','جمع کل','عملیات'],
+  list.map(m=>[
+   '<input type="checkbox" style="width:18px;height:18px;margin:0" '+(selectedMaterialSet.has(m.id)?'checked':'')+' onchange="toggleMaterialSelect(\''+m.id+'\',this)">',
+   m.period==='current'?'<span class="badge b-cur">فعلی</span>':'<span class="badge b-prev">قبلی</span>',
+   esc(m.kind),
+   esc(m.name),
+   num(m.qty)+' '+esc(m.unit||''),
+   money(m.price),
+   money(num(m.qty)*num(m.price)),
+   admin
+    ? '<div class="actions"><button class="btn small" onclick="editMaterial(\''+m.id+'\')">ویرایش</button><button class="btn red small" onclick="deleteMaterial(\''+m.id+'\')">حذف</button></div>'
+    : '<span style="color:#68778a;font-size:11px">قفل‌شده (فقط مدیر)</span>'
+  ])
+ ):'<div class="empty">موردی ثبت نشده است.</div>';
+}
+
+/* SELECTORS AND SALES */
+function filterSaleProducts(){
+ let oldP=$('saleProduct').value;
+ let selectedCat=$('saleCategory')?$('saleCategory').value:'';
+ let filtered=db.products.filter(p=>!selectedCat||(p.category||'').trim()===selectedCat);
+
+ $('saleProduct').innerHTML=filtered.map(p=>{
+  let catLabel=p.category?' ['+esc(p.category)+']':'';
+  return '<option value="'+p.id+'">'+esc(p.name)+catLabel+' - '+money(p.sell)+' (موجودی: '+num(p.stock)+')</option>';
+ }).join('');
+
+ if(filtered.some(p=>p.id===oldP)){
+  $('saleProduct').value=oldP;
+ }
+ syncSaleDefaultPrice();
+}
+
+function refreshSelectors(){
+ let oldC=$('saleCustomer').value;
+ let oldCat=$('saleCategory')?$('saleCategory').value:'';
+ let oldP=$('saleProduct').value;
+ let oldL=$('ledgerCustomer').value;
+
+ $('saleCustomer').innerHTML=db.customers.map(c=>'<option value="'+c.id+'">'+esc(c.name)+'</option>').join('');
+
+ if($('saleCategory')){
+  let cats=[...new Set(db.products.map(p=>(p.category||'').trim()).filter(Boolean))];
+  $('saleCategory').innerHTML='<option value="">همه دسته‌ها ('+db.products.length+')</option>'+
+   cats.map(cat=>'<option value="'+esc(cat)+'">'+esc(cat)+'</option>').join('');
+  if(cats.includes(oldCat))$('saleCategory').value=oldCat;
+ }
+
+ let activeCat=$('saleCategory')?$('saleCategory').value:'';
+ let filteredProducts=db.products.filter(p=>!activeCat||(p.category||'').trim()===activeCat);
+
+ $('saleProduct').innerHTML=filteredProducts.map(p=>{
+  let catLabel=p.category?' ['+esc(p.category)+']':'';
+  return '<option value="'+p.id+'">'+esc(p.name)+catLabel+' - '+money(p.sell)+' (موجودی: '+num(p.stock)+')</option>';
+ }).join('');
+
+ $('ledgerCustomer').innerHTML=db.customers.map(c=>'<option value="'+c.id+'">'+esc(c.name)+'</option>').join('');
+
+ if(db.customers.some(c=>c.id===oldC))$('saleCustomer').value=oldC;
+ if(filteredProducts.some(p=>p.id===oldP))$('saleProduct').value=oldP;
+ if(db.customers.some(c=>c.id===oldL))$('ledgerCustomer').value=oldL;
+}
+
+function syncSaleDefaultPrice(){
+ const p=db.products.find(x=>x.id===$('saleProduct').value);
+ $('salePrice').value=p?num(p.sell):0;
+}
+
+function prepareSale(){
+ refreshSelectors();
+ if(!$('saleDate').value)$('saleDate').value=today();
+ syncSaleDefaultPrice();
+ renderSaleItems();
+}
+
+function addSaleItem(){
+ let id=$('saleProduct').value;
+ let qty=num($('saleQty').value);
+ let unitPrice=num($('salePrice').value);
+ let p=db.products.find(x=>x.id===id);
+
+ if(!p)return alert('ابتدا یک جنس انتخاب کنید.');
+ if(qty<=0)return alert('تعداد باید بیشتر از صفر باشد.');
+
+ let totalProductQty=cart.filter(x=>x.productId===id).reduce((a,x)=>a+x.qty,0);
+ if(totalProductQty+qty>num(p.stock))return alert('موجودی جنس کافی نیست. موجودی فعلی: '+num(p.stock));
+
+ let old=cart.find(x=>x.productId===id&&num(x.price)===unitPrice);
+ if(old){
+  old.qty+=qty;
+ }else{
+  cart.push({
+   productId:p.id,
+   name:p.name,
+   qty,
+   price:unitPrice,
+   cost:p.buy
+  });
+ }
+ $('saleQty').value=1;
+ syncSaleDefaultPrice();
+ renderSaleItems();
+}
+
+function updateCartItemQty(idx,val){
+ if(!cart[idx])return;
+ let newQty=num(val);
+ if(newQty<=0){
+  cart.splice(idx,1);
+  renderSaleItems();
+  return;
+ }
+ let item=cart[idx];
+ let prod=db.products.find(p=>p.id===item.productId);
+ let otherQty=cart.reduce((sum,x,i)=>i!==idx&&x.productId===item.productId?sum+num(x.qty):sum,0);
+ let maxAllowed=prod?num(prod.stock):newQty+otherQty;
+ if(otherQty+newQty>maxAllowed){
+  alert('موجودی کافی نیست. حداکثر تعداد مجاز: '+Math.max(0,maxAllowed-otherQty));
+  renderSaleItems();
+  return;
+ }
+ item.qty=newQty;
+ renderSaleItems();
+}
+
+function updateCartItemPrice(idx,val){
+ if(!cart[idx])return;
+ cart[idx].price=num(val);
+ renderSaleItems();
+}
+
+function removeSaleItem(idx){
+ cart.splice(idx,1);
+ renderSaleItems();
+}
+
+function renderSaleItems(){
+ let subtotal=cart.reduce((a,x)=>a+x.qty*x.price,0);
+ let discount=num($('saleDiscount').value);
+ let total=Math.max(0,subtotal-discount);
+
+ $('saleItems').innerHTML=cart.length?table(
+  ['جنس','تعداد','قیمت واحد','مجموع','حذف'],
+  cart.map((x,idx)=>[
+   esc(x.name),
+   '<input type="number" min="1" step="1" style="width:80px;margin:0;padding:6px" value="'+num(x.qty)+'" onchange="updateCartItemQty('+idx+',this.value)">',
+   '<input type="number" min="0" step="any" style="width:110px;margin:0;padding:6px" value="'+num(x.price)+'" onchange="updateCartItemPrice('+idx+',this.value)">',
+   money(x.qty*x.price),
+   '<button class="btn red small" onclick="removeSaleItem('+idx+')">حذف</button>'
+  ])
+ ):'<div class="empty">هنوز جنسی انتخاب نشده است.</div>';
+
+ $('saleTotal').textContent='مجموع: '+money(total);
+}
+
+function editInvoice(id){
+ if(!requireAdmin('کارمندان اجازه اصلاح فاکتورهای ثبت‌شده را ندارند.'))return;
+ if(editingSaleId)return alert('ابتدا اصلاح فاکتور فعلی را ثبت یا لغو کنید.');
+ const s=db.sales.find(x=>x.id===id);
+ if(!s)return;
+
+ editingSaleId=s.id;
+ editingSaleBackup=JSON.parse(JSON.stringify(s));
+
+ s.items.forEach(item=>{
+  const prod=db.products.find(p=>p.id===item.productId);
+  if(prod)prod.stock=num(prod.stock)+num(item.qty);
+ });
+
+ cart=s.items.map(i=>({
+  productId:i.productId,
+  name:i.name,
+  qty:num(i.qty),
+  price:num(i.price),
+  cost:num(i.cost??i.buy??0)
+ }));
+
+ showPage('sales');
+ refreshSelectors();
+ $('saleCustomer').value=s.customerId;
+ $('saleDate').value=s.date;
+ $('saleDiscount').value=num(s.discount);
+ $('salePaid').value=num(s.paid);
+ $('salePageTitle').textContent='اصلاح فاکتور '+s.invoiceNo;
+ $('editSaleNotice').style.display='block';
+ $('editSaleNotice').textContent='در حال اصلاح فاکتور '+s.invoiceNo+' هستید. پس از انجام تغییرات، دکمه ذخیره تغییرات را بزنید.';
+ $('completeSaleBtn').textContent='ذخیره تغییرات فاکتور';
+ $('cancelEditSaleBtn').style.display='inline-block';
+ syncSaleDefaultPrice();
+ renderSaleItems();
+}
+
+function deleteInvoice(id){
+ if(!requireAdmin('کارمندان اجازه حذف فاکتورها را ندارند.'))return;
+ if(editingSaleId===id){
+  cancelEditSale();
+ }
+ const s=db.sales.find(x=>x.id===id);
+ if(!s)return;
+ if(!confirm('فاکتور '+s.invoiceNo+' حذف شود و موجودی اجناس به انبار برگردد؟'))return;
+
+ s.items.forEach(item=>{
+  const prod=db.products.find(p=>p.id===item.productId);
+  if(prod)prod.stock=num(prod.stock)+num(item.qty);
+ });
+
+ db.sales=db.sales.filter(x=>x.id!==id);
+ save();
+ renderAll();
+ alert('فاکتور حذف شد و موجودی انبار به‌روزرسانی گردید.');
+}
+
+function cancelEditSale(){
+ if(!editingSaleId||!editingSaleBackup)return;
+ editingSaleBackup.items.forEach(item=>{
+  const prod=db.products.find(p=>p.id===item.productId);
+  if(prod)prod.stock=Math.max(0,num(prod.stock)-num(item.qty));
+ });
+ editingSaleId=null;
+ editingSaleBackup=null;
+ cart=[];
+ $('saleDiscount').value=0;
+ $('salePaid').value=0;
+ $('salePageTitle').textContent='ثبت فروش جدید';
+ $('editSaleNotice').style.display='none';
+ $('completeSaleBtn').textContent='ثبت فروش و صدور فاکتور';
+ $('cancelEditSaleBtn').style.display='none';
+ renderSaleItems();
+}
+
+function completeSale(){
+ let customerId=$('saleCustomer').value;
+ if(!customerId)return alert('مشتری را انتخاب کنید.');
+ if(!cart.length)return alert('حداقل یک جنس اضافه کنید.');
+
+ for(let item of cart){
+  let p=db.products.find(x=>x.id===item.productId);
+  let totalQtyForProd=cart.filter(x=>x.productId===item.productId).reduce((a,x)=>a+x.qty,0);
+  if(!p||p.stock<totalQtyForProd)
+   return alert('موجودی '+item.name+' کافی نیست.');
+ }
+
+ let subtotal=cart.reduce((a,x)=>a+x.qty*x.price,0);
+ let discount=num($('saleDiscount').value);
+ if(discount>subtotal)return alert('تخفیف از مجموع فروش بیشتر است.');
+
+ let total=subtotal-discount;
+ let paid=num($('salePaid').value);
+ if(paid>total)return alert('مبلغ پرداختی از مبلغ فاکتور بیشتر است.');
+
+ let previousBalance=editingSaleBackup?num(editingSaleBackup.previousBalance):customerBalance(customerId);
+ let number=num(db.settings.next_invoice_number)||1;
+ let invoiceNo=editingSaleBackup?editingSaleBackup.invoiceNo:((db.settings.invoice_prefix||'RBC-')+String(number).padStart(5,'0'));
+
+ let sale={
+  id:editingSaleBackup?editingSaleBackup.id:uid(),
+  invoiceNo,
+  customerId,
+  date:$('saleDate').value||today(),
+  items:cart.map(i=>({...i,buy:i.cost})),
+  totalBeforeDiscount:subtotal,
+  discount,
+  total,
+  costTotal:cart.reduce((a,i)=>a+i.qty*i.cost,0),
+  paid,
+  previousBalance,
+  createdBy:db.settings.user_name||'کاربر',
+  createdAt:editingSaleBackup?editingSaleBackup.createdAt:Date.now(),
+  updatedAt:Date.now()
+ };
+
+ cart.forEach(i=>{
+  let p=db.products.find(p=>p.id===i.productId);
+  p.stock-=i.qty;
+ });
+
+ if(editingSaleId){
+  let idx=db.sales.findIndex(x=>x.id===editingSaleId);
+  if(idx>=0)db.sales[idx]=sale;
+  editingSaleId=null;
+  editingSaleBackup=null;
+  $('salePageTitle').textContent='ثبت فروش جدید';
+  $('editSaleNotice').style.display='none';
+  $('completeSaleBtn').textContent='ثبت فروش و صدور فاکتور';
+  $('cancelEditSaleBtn').style.display='none';
+ }else{
+  db.sales.push(sale);
+  db.settings.next_invoice_number=number+1;
+ }
+
+ save();
+ cart=[];
+ $('saleDiscount').value=0;
+ $('salePaid').value=0;
+
+ renderAll();
+ showInvoice(sale.id);
+}
+
+/* INVOICES */
+function invoicePaid(s){
+ return num(s.paid)+db.payments.filter(p=>p.invoiceId===s.id).reduce((a,p)=>a+num(p.amount),0);
+}
+
+function renderInvoices(){
+ let q=$('iSearch').value.trim().toLowerCase();
+ let list=[...db.sales]
+  .sort((a,b)=>b.createdAt-a.createdAt)
+  .filter(s=>(s.invoiceNo+' '+customerName(s.customerId)).toLowerCase().includes(q));
+ const admin=isAdmin();
+
+ $('invoiceList').innerHTML=list.length?table(
+  ['شماره','مشتری','تاریخ','مبلغ','پرداخت','باقی','عملیات'],
+  list.map(s=>[
+   '<strong>'+esc(s.invoiceNo)+'</strong>',
+   esc(customerName(s.customerId)),
+   esc(s.date),
+   money(s.total),
+   money(invoicePaid(s)),
+   money(Math.max(0,s.total-invoicePaid(s))),
+   '<div class="actions">'+
+   '<button class="btn small" onclick="showInvoice(\''+s.id+'\')">مشاهده</button>'+
+   (admin
+    ? '<button class="btn orange small" onclick="editInvoice(\''+s.id+'\')">اصلاح</button><button class="btn red small" onclick="deleteInvoice(\''+s.id+'\')">حذف</button>'
+    : '<span style="color:#68778a;font-size:11px">قفل‌شده</span>')+
+   '</div>'
+  ])
+ ):'<div class="empty">فاکتوری موجود نیست.</div>';
+}
+
+function buildInvoiceSvg(d){
+ const fmt=n=>new Intl.NumberFormat("en-US",{maximumFractionDigits:2}).format(Number(n)||0);
+ const xml=s=>String(s??"").replace(/[<>&'"]/g,c=>({"<":"&lt;",">":"&gt;","&":"&amp;","'":"&apos;",'"':"&quot;"}[c]));
+ const i=d.invoice, st=d.settings, currency=st.currency||"AFN";
+ const paid=d.payments.reduce((a,p)=>a+Number(p.amount),0), balance=Number(i.total)-paid, previousBalance=Number(i.previous_balance)||0, finalBalance=previousBalance+balance;
+ const mc=document.createElement("canvas").getContext("2d");
+ mc.font="24px Tahoma, Arial, sans-serif";
+ const wrap=(txt,maxW)=>{
+  const out=[];let cur="";
+  String(txt??"").split(/\s+/).filter(Boolean).forEach(w=>{
+   while(mc.measureText(w).width>maxW&&w.length>1){
+    let k=w.length;
+    while(k>1&&mc.measureText(w.slice(0,k)).width>maxW)k--;
+    if(cur){out.push(cur);cur=""}
+    out.push(w.slice(0,k));w=w.slice(k);
+   }
+   const t2=cur?cur+" "+w:w;
+   if(mc.measureText(t2).width<=maxW)cur=t2;else{if(cur)out.push(cur);cur=w}
+  });
+  if(cur)out.push(cur);
+  return out.length?out:[""];
+ };
+ const R=(x,y,s,o={})=>`<text x="${x}" y="${y}" text-anchor="start" direction="rtl" font-family="Tahoma, Arial, sans-serif" font-size="${o.s||25}"${o.b?' font-weight="bold"':""} fill="${o.c||"#334155"}">${xml(s)}</text>`;
+ const Lt=(x,y,s,o={})=>`<text x="${x}" y="${y}" text-anchor="start" direction="ltr" font-family="Tahoma, Arial, sans-serif" font-size="${o.s||25}"${o.b?' font-weight="bold"':""} fill="${o.c||"#334155"}">${xml(s)}</text>`;
+ const C=(x,y,s,o={})=>`<text x="${x}" y="${y}" text-anchor="middle" direction="rtl" font-family="Tahoma, Arial, sans-serif" font-size="${o.s||25}"${o.b?' font-weight="bold"':""} fill="${o.c||"#334155"}">${xml(s)}</text>`;
+ const BLUE="#123f91", lineH=36;
+ let out="";
+
+ const addrLines=st.company_address?wrap(st.company_address,720).slice(0,2):[];
+ out+=`<rect x="0" y="0" width="1240" height="230" fill="${BLUE}"/>`;
+ out+=`<rect x="1035" y="25" width="145" height="145" rx="14" fill="#ffffff"/>`;
+ out+=`<image href="${BRAND_LOGO}" x="1043" y="33" width="129" height="129"/>`;
+ out+=R(1015,82,st.company_name||"RBC Company",{s:48,b:1,c:"#fff"});
+ out+=R(1015,124,st.company_slogan||"TOGETHER FOR A BETTER FUTURE",{s:22,b:1,c:"#cde2ff"});
+ if(st.company_phone)out+=R(1160,202,"تلفن: "+st.company_phone,{s:24,c:"#e4edff"});
+ addrLines.forEach((l,k)=>{out+=R(860,202+k*26,l,{s:21,c:"#e4edff"})});
+ out+=Lt(80,95,"INVOICE",{s:32,c:"#fff"});
+ out+=Lt(80,150,i.invoice_no,{s:26,c:"#fff"});
+
+ let y=300;
+ out+=R(1160,y,"مشتری: "+i.customer_name,{s:30,c:BLUE}); y+=52;
+ out+=R(1160,y,"تاریخ: "+i.date,{s:26}); y+=52;
+ out+=R(1160,y,"تلفن: "+(i.customer_phone||"—"),{s:26});
+ const custAddr=wrap(i.customer_address||"—",1000);
+ custAddr.forEach((l,k)=>{ if(k===0)y+=52; else y+=lineH; out+=R(1160,y,(k===0?"آدرس: ":"")+l,{s:26}) });
+
+ const tableTop=y+50;
+ out+=`<rect x="60" y="${tableTop}" width="1120" height="70" rx="8" fill="#eaf0fa"/>`;
+ const hy=tableTop+45;
+ out+=C(1140,hy,"ردیف",{c:BLUE})+R(1085,hy,"جنس",{c:BLUE})+C(570,hy,"تعداد",{c:BLUE})+C(395,hy,"قیمت واحد",{c:BLUE})+C(170,hy,"مجموع",{c:BLUE});
+ let rowTop=tableTop+70;
+ d.items.forEach((x,n)=>{
+  const lines=wrap(x.product_name,430);
+  const h=Math.max(78,lines.length*lineH+34);
+  const cy=rowTop+h/2+9;
+  out+=`<line x1="60" y1="${rowTop}" x2="1180" y2="${rowTop}" stroke="#dce4f2"/>`;
+  out+=C(1140,cy,String(n+1),{c:"#17233a",s:24});
+  const ly=rowTop+h/2-(lines.length-1)*lineH/2+9;
+  lines.forEach((l,k)=>{out+=R(1085,ly+k*lineH,l,{c:"#17233a",s:24})});
+  out+=C(570,cy,x.qty+" "+x.unit,{c:"#17233a",s:24})+C(395,cy,fmt(x.price),{c:"#17233a",s:24})+C(170,cy,fmt(x.line_total),{c:"#17233a",s:24});
+  rowTop+=h;
+ });
+ out+=`<line x1="60" y1="${rowTop}" x2="1180" y2="${rowTop}" stroke="#dce4f2"/>`;
+
+ const tot=[
+  ["مجموع",fmt(i.subtotal)],
+  ["تخفیف",fmt(i.discount)],
+  ["مانده قبلی",fmt(previousBalance)],
+  ["قابل پرداخت",fmt(i.total),"b"],
+  ["پرداخت شده",fmt(paid)],
+  ["باقی‌مانده فاکتور",fmt(balance)],
+  ["مانده نهایی حساب",fmt(finalBalance),"r"]
+ ];
+ const totTop=rowTop+40;
+ const rh=r=>r[2]?60:50;
+ const totH=tot.reduce((a,r)=>a+rh(r),0)+30;
+ out+=`<rect x="620" y="${totTop}" width="560" height="${totH}" rx="12" fill="#f3f6fc"/>`;
+ let ty=totTop+15;
+ tot.forEach(r=>{
+  const base=ty+rh(r)/2+9;
+  const o=r[2]==="b"?{s:30,b:1,c:BLUE}:r[2]==="r"?{s:28,b:1,c:"#a52626"}:{s:25};
+  out+=R(1150,base,r[0],o)+Lt(650,base,r[1]+" "+currency,o);
+  ty+=rh(r);
+ });
+
+ const signTop=totTop+totH+50;
+ out+=`<rect x="640" y="${signTop}" width="540" height="150" rx="10" fill="none" stroke="#cbd5e6" stroke-width="2"/>`;
+ out+=`<rect x="60" y="${signTop}" width="540" height="150" rx="10" fill="none" stroke="#cbd5e6" stroke-width="2"/>`;
+ out+=C(910,signTop+45,"امضا و مهر فروشنده",{s:24,c:"#64748b"});
+ out+=C(330,signTop+45,"امضای خریدار",{s:24,c:"#64748b"});
+
+ const H=signTop+150+120;
+ out+=C(620,signTop+150+62,(st.company_slogan||"TOGETHER FOR A BETTER FUTURE")+" — تشکر از خرید شما",{s:23,c:"#64748b"});
+
+ const svg=`<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="${H}" viewBox="0 0 1240 ${H}"><rect width="100%" height="100%" fill="#fff"/>${out}</svg>`;
+ return {svg,H};
+}
+
+function invoiceData(s){
+ let c=db.customers.find(x=>x.id===s.customerId);
+ let st=db.settings;
+ let liveBalance=s.customerId?customerBalance(s.customerId):0;
+ let currentInvoiceDue=Math.max(0,num(s.total)-invoicePaid(s));
+ let prevBalance=Number.isFinite(liveBalance)?Math.max(0,liveBalance-currentInvoiceDue):num(s.previousBalance);
+ return {
+  invoice:{invoice_no:s.invoiceNo,date:s.date,customer_name:c?.name||'',customer_phone:c?.phone||'',customer_address:c?.address||'',
+   subtotal:s.totalBeforeDiscount,discount:s.discount,total:s.total,previous_balance:prevBalance},
+  items:s.items.map(i=>({product_name:i.name,qty:i.qty,unit:'عدد',price:i.price,line_total:i.qty*i.price})),
+  payments:[{amount:invoicePaid(s)}],
+  settings:{company_name:st.company_name,company_phone:st.company_phone,company_address:st.company_address,company_slogan:st.company_slogan,currency:st.currency||'AFN'}
+ };
+}
+
+function invoiceSvgUrl(s){
+ return 'data:image/svg+xml;charset=utf-8,'+encodeURIComponent(buildInvoiceSvg(invoiceData(s)).svg);
+}
+
+function showInvoice(id){
+ let s=db.sales.find(x=>x.id===id);
+ if(!s)return;
+ currentInvoiceId=id;
+ const admin=isAdmin();
+
+ $('invoicePrint').innerHTML=`
+  <div style="max-width:850px;margin:auto;background:#fff;border-radius:8px;overflow:hidden;box-shadow:0 2px 10px #00000014">
+   <img alt="invoice" style="width:100%;display:block" src="${invoiceSvgUrl(s)}">
+  </div>
+  <div class="no-print" style="text-align:center;padding:20px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap">
+   <button class="btn" onclick="saveInvoiceImage()">ذخیره عکس فاکتور در گالری</button>
+   <button class="btn green" onclick="shareInvoiceWhatsApp()">ارسال واتساپ</button>
+   ${admin?'<button class="btn orange" onclick="editInvoice(\''+s.id+'\')">اصلاح فاکتور</button>':''}
+   <button class="btn" onclick="window.print()">چاپ فاکتور</button>
+   <button class="btn gray" onclick="showPage('invoices')">بازگشت به فاکتورها</button>
+  </div>`;
+
+ document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+ $('invoicePrint').classList.add('active');
+}
+
+/* GALLERY SAVE & WHATSAPP SHARE */
+function invoiceCanvas(){
+ let s=db.sales.find(x=>x.id===currentInvoiceId);
+ if(!s)return Promise.resolve(null);
+ const r=buildInvoiceSvg(invoiceData(s));
+ return new Promise(res=>{
+  const img=new Image();
+  img.onload=()=>{
+   const cv=document.createElement('canvas');
+   cv.width=2480;cv.height=r.H*2;
+   cv.getContext('2d').drawImage(img,0,0,cv.width,cv.height);
+   res(cv);
+  };
+  img.onerror=()=>res(null);
+  img.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(r.svg);
+ });
+}
+
+function isNativeApp(){
+ return !!(window.Capacitor&&window.Capacitor.isNativePlatform&&window.Capacitor.isNativePlatform());
+}
+
+function blobToBase64(blob){
+ return new Promise((res,rej)=>{
+  const r=new FileReader();
+  r.onload=()=>res(String(r.result).split(',')[1]);
+  r.onerror=rej;
+  r.readAsDataURL(blob);
+ });
+}
+
+async function saveImageToGalleryFolder(blob,filename,subFolder='Invoices'){
+ const folderPath=`Pictures/RBC Company/${subFolder}`;
+ const fullPath=`${folderPath}/${filename}`;
+ const cap=window.Capacitor,P=cap&&cap.Plugins;
+
+ if(isNativeApp()&&P&&P.Filesystem){
+  const b64=await blobToBase64(blob);
+  const fsDir=(cap&&cap.FilesystemDirectory)||{};
+  const candidates=[
+   {dir:fsDir.ExternalStorage||'EXTERNAL_STORAGE',path:fullPath},
+   {dir:fsDir.External||'EXTERNAL',path:fullPath},
+   {dir:fsDir.Documents||'DOCUMENTS',path:`RBC Company/${subFolder}/${filename}`}
+  ];
+  let lastErr=null;
+  for(const c of candidates){
+   try{
+    const w=await P.Filesystem.writeFile({
+     path:c.path,
+     data:b64,
+     directory:c.dir,
+     recursive:true
+    });
+    return w.uri||(c.dir+'/'+c.path);
+   }catch(e){
+    lastErr=e;
+   }
+  }
+  throw lastErr||new Error('Filesystem write failed');
+ }
+
+ const url=URL.createObjectURL(blob);
+ const a=document.createElement('a');
+ a.href=url;
+ a.download=filename;
+ document.body.appendChild(a);
+ a.click();
+ document.body.removeChild(a);
+ setTimeout(()=>URL.revokeObjectURL(url),1500);
+ return filename;
+}
+
+async function shareImageBlob(blob,filename,title,text){
+ const cap=window.Capacitor,P=cap&&cap.Plugins;
+
+ if(isNativeApp()&&P&&P.Filesystem&&P.Share){
+  const b64=await blobToBase64(blob);
+  const fsDir=(cap&&cap.FilesystemDirectory)||{};
+  const w=await P.Filesystem.writeFile({path:filename,data:b64,directory:fsDir.Cache||'CACHE'});
+  await P.Share.share({title,text,files:[w.uri],dialogTitle:title});
+  return true;
+ }
+
+ const file=new File([blob],filename,{type:'image/png'});
+ if(navigator.share&&navigator.canShare&&navigator.canShare({files:[file]})){
+  await navigator.share({files:[file],title,text});
+  return true;
+ }
+ return false;
+}
+
+async function saveInvoiceImage(){
+ let s=db.sales.find(x=>x.id===currentInvoiceId);
+ let cv=await invoiceCanvas();
+ if(!s||!cv)return alert('تصویر فاکتور آماده نشد.');
+
+ cv.toBlob(async blob=>{
+  if(!blob)return alert('ساخت تصویر فاکتور موفق نشد.');
+  try{
+   const savedPath=await saveImageToGalleryFolder(blob,s.invoiceNo+'.png','Invoices');
+   alert('عکس فاکتور در گالری ذخیره شد:\n'+savedPath);
+  }catch(e){
+   let detail=String((e&&e.message)||e||'خطای نامشخص');
+   alert('ذخیره عکس در گالری انجام نشد. دسترسی حافظه برنامه را بررسی کنید.\nجزئیات: '+detail);
+  }
+ },'image/png');
+}
+
+async function shareInvoiceWhatsApp(){
+ let s=db.sales.find(x=>x.id===currentInvoiceId);
+ let cv=await invoiceCanvas();
+ if(!s||!cv)return alert('تصویر فاکتور آماده نشد.');
+
+ cv.toBlob(async blob=>{
+  if(!blob)return alert('ساخت تصویر موفق نشد.');
+  try{
+   let ok=await shareImageBlob(blob,s.invoiceNo+'.png',db.settings.company_name||'RBC Company','فاکتور '+s.invoiceNo);
+   if(!ok){
+    await saveImageToGalleryFolder(blob,s.invoiceNo+'.png','Invoices');
+    alert('تصویر در گالری ذخیره شد. آن را از گالری در واتساپ ارسال کنید.');
+   }
+  }catch(e){
+   let msg=String((e&&e.message)||e||'');
+   if((e&&e.name==='AbortError')||/cancel/i.test(msg))return;
+   alert('ارسال موفق نشد. دوباره تلاش کنید.\nجزئیات: '+msg);
+  }
+ },'image/png');
+}
+
+/* LEDGER & PAYMENT RECEIPT */
+function prepareLedger(){
+ refreshSelectors();
+ if(!$('paymentDate').value)$('paymentDate').value=today();
+ renderLedger();
+}
+
+function getReceiptNo(p){
+ if(p&&p.receiptNo)return p.receiptNo;
+ let idx=db.payments.findIndex(x=>x.id===p.id);
+ let numVal=idx>=0?(idx+1):(num(db.settings.next_receipt_number)||1);
+ return (db.settings.receipt_prefix||'REC-')+String(numVal).padStart(5,'0');
+}
+
+function computeReceiptInvoiceDetails(p){
+ let custSales=[...db.sales]
+  .filter(s=>s.customerId===p.customerId&&(Number(s.createdAt)||0)<=(Number(p.createdAt)||Infinity))
+  .sort((a,b)=>(Number(a.createdAt)||0)-(Number(b.createdAt)||0)||String(a.date).localeCompare(String(b.date)));
+
+ let priorPayments=db.payments.filter(x=>
+  x.customerId===p.customerId&&
+  x.id!==p.id&&
+  ((Number(x.createdAt)||0)<(Number(p.createdAt)||0)||
+   ((Number(x.createdAt)||0)===(Number(p.createdAt)||0)&&String(x.id)<String(p.id)))
+ );
+
+ let priorPool=priorPayments.reduce((a,x)=>a+num(x.amount),0);
+ let openInvoices=[];
+
+ custSales.forEach(s=>{
+  let paidBeforeThis=num(s.paid)+db.payments.filter(x=>x.invoiceId===s.id&&x.id!==p.id&&((Number(x.createdAt)||0)<=(Number(p.createdAt)||0))).reduce((a,x)=>a+num(x.amount),0);
+  let dueBeforeThis=Math.max(0,num(s.total)-paidBeforeThis);
+  if(dueBeforeThis>0){
+   let autoCovered=Math.min(dueBeforeThis,priorPool);
+   priorPool=Math.max(0,priorPool-autoCovered);
+   let actualDueBeforePayment=Math.max(0,dueBeforeThis-autoCovered);
+   if(actualDueBeforePayment>0){
+    openInvoices.push({
+     invoiceNo:s.invoiceNo,
+     dueBefore:actualDueBeforePayment,
+     paidNow:0,
+     dueAfter:actualDueBeforePayment
+    });
+   }
+  }
+ });
+
+ let remainingPayment=num(p.amount);
+ openInvoices.forEach(inv=>{
+  let alloc=Math.min(inv.dueBefore,remainingPayment);
+  inv.paidNow=alloc;
+  inv.dueAfter=Math.max(0,inv.dueBefore-alloc);
+  remainingPayment=Math.max(0,remainingPayment-alloc);
+ });
+
+ if(!openInvoices.length){
+  return {
+   text:p.invoiceNo||'بدون فاکتور باقی‌مانده',
+   lines:[p.invoiceNo||'بدون فاکتور باقی‌مانده']
+  };
+ }
+
+ let lines=openInvoices.map(inv=>
+  `${inv.invoiceNo} (باقی قبل: ${inv.dueBefore.toLocaleString('en-US')} | پرداخت این بار: ${inv.paidNow.toLocaleString('en-US')} | باقی بعد: ${inv.dueAfter.toLocaleString('en-US')})`
+ );
+ return {
+  text:lines.join(' ، '),
+  lines
+ };
+}
+
+function addCustomerPayment(){
+ let id=$('ledgerCustomer').value;
+ let amount=num($('paymentAmount').value);
+
+ if(!id)return alert('مشتری را انتخاب کنید.');
+ if(amount<=0)return alert('مبلغ پرداخت را وارد کنید.');
+
+ let balance=customerBalance(id);
+ if(balance<=0)return alert('این مشتری قرض ندارد.');
+ if(amount>balance)return alert('مبلغ پرداخت از باقی‌داری بیشتر است.');
+
+ let nextRecNum=num(db.settings.next_receipt_number)||1;
+ let recPrefix=db.settings.receipt_prefix||'REC-';
+ let receiptNo=recPrefix+String(nextRecNum).padStart(5,'0');
+
+ let paymentId=uid();
+ db.payments.push({
+  id:paymentId,
+  receiptNo,
+  customerId:id,
+  amount,
+  date:$('paymentDate').value||today(),
+  note:$('paymentNote').value.trim(),
+  previousBalance:balance,
+  newBalance:Math.max(0,balance-amount),
+  createdBy:db.settings.user_name||'کاربر',
+  createdAt:Date.now(),
+  updatedAt:Date.now()
+ });
+ db.settings.next_receipt_number=nextRecNum+1;
+
+ save();
+ $('paymentAmount').value='';
+ $('paymentNote').value='';
+ $('paymentDate').value=today();
+
+ renderLedger();
+ renderAll();
+ showReceipt(paymentId);
+}
+
+function showReceipt(id){
+ let p=db.payments.find(x=>x.id===id);
+ if(!p)return;
+ currentReceiptId=id;
+
+ let c=db.customers.find(x=>x.id===p.customerId);
+ let previous=Number.isFinite(Number(p.previousBalance))
+  ?num(p.previousBalance)
+  :num(p.newBalance)+num(p.amount);
+ let recNo=getReceiptNo(p);
+ let invDetails=computeReceiptInvoiceDetails(p);
+ let invHtml=invDetails.lines.map(l=>`<div style="margin-top:4px;font-size:16px;color:#1e293b">• ${esc(l)}</div>`).join('');
+
+ $('receiptPrint').innerHTML=`
+  <div id="receiptContent" style="max-width:850px;margin:auto;padding:0 24px 30px;background:white;font-family:Tahoma,Arial">
+   <div style="background:#19458f;color:white;padding:24px 30px;display:flex;align-items:center;justify-content:space-between;gap:14px">
+    <div style="display:flex;align-items:center;gap:14px">
+     <img src="${BRAND_LOGO}" style="width:68px;height:68px;border-radius:12px;background:white;padding:3px">
+     <div style="text-align:right">
+      <div style="font-size:20px;color:#cfe2ff">PAYMENT RECEIPT</div>
+      <div style="font-size:32px;font-weight:bold">${esc(db.settings.company_name||'RBC Company')}</div>
+      <div style="font-size:14px;color:#dbeafe">${esc(db.settings.company_slogan||'TOGETHER FOR A BETTER FUTURE')}</div>
+     </div>
+    </div>
+    <div style="font-size:15px;text-align:left;line-height:1.8">${esc(db.settings.company_address||'کابل‌تاور، کابل، افغانستان')}<br>${esc(db.settings.company_phone||'0702055715')}</div>
+   </div>
+   <div style="text-align:right;padding:25px 8px;line-height:2;font-size:18px">
+    <h3 style="color:#19458f">رسید دریافت پول</h3>
+    <p>شماره رسید: ${esc(recNo)}</p>
+    <p>نام مشتری: ${esc(c?.name||'')}</p>
+    <p>تاریخ: ${esc(p.date)}</p>
+    <div><strong>شماره فاکتور مرتبط:</strong>${invHtml}</div>
+   </div>
+   <div style="background:#eaf0fb;padding:24px;text-align:right;font-size:23px;font-weight:bold;color:#19458f">
+    مبلغ دریافتی: ${money(p.amount)}
+   </div>
+   <div style="text-align:right;padding:22px;line-height:2;font-size:19px">
+    <p>مانده حساب قبل از پرداخت: ${money(previous)}</p>
+    <p style="font-weight:bold;color:#19458f">مانده حساب جدید: ${money(p.newBalance)}</p>
+    <p>یادداشت: ${esc(p.note||'—')}</p>
+   </div>
+   <p style="text-align:center;color:#68778a;padding:15px">${esc(db.settings.company_slogan||'TOGETHER FOR A BETTER FUTURE')} | با هم برای آینده بهتر</p>
+   <p style="text-align:center;color:#68778a">با تشکر از پرداخت شما</p>
+  </div>
+  <div class="no-print" style="text-align:center;padding:18px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap">
+   <button class="btn" onclick="saveReceiptImage()">ذخیره عکس رسید در گالری</button>
+   <button class="btn green" onclick="shareReceiptWhatsApp()">ارسال رسید واتساپ</button>
+   <button class="btn" onclick="window.print()">چاپ رسید</button>
+   <button class="btn gray" onclick="showPage('ledger')">بازگشت به دفترکل</button>
+  </div>`;
+
+ document.querySelectorAll('.page').forEach(x=>x.classList.remove('active'));
+ $('receiptPrint').classList.add('active');
+}
+
+function receiptCanvas(){
+ let p=db.payments.find(x=>x.id===currentReceiptId);
+ if(!p)return null;
+ let c=db.customers.find(x=>x.id===p.customerId);
+ let previous=Number.isFinite(Number(p.previousBalance))?num(p.previousBalance):num(p.newBalance)+num(p.amount);
+ let recNo=getReceiptNo(p);
+ let invDetails=computeReceiptInvoiceDetails(p);
+
+ const extraLines=Math.max(0,invDetails.lines.length-1);
+ const cv=document.createElement('canvas');
+ cv.width=1600;cv.height=1500+extraLines*52;
+ const ctx=cv.getContext('2d');
+ ctx.fillStyle='#fff';ctx.fillRect(0,0,cv.width,cv.height);
+ ctx.fillStyle='#19458f';ctx.fillRect(0,0,1600,280);
+ ctx.direction='ltr';ctx.textAlign='left';ctx.fillStyle='#fff';ctx.font='42px Tahoma';ctx.fillText('PAYMENT RECEIPT',90,110);
+ ctx.textAlign='right';ctx.font='bold 64px Tahoma';ctx.fillText(db.settings.company_name||'RBC Company',1360,105);
+ ctx.font='25px Tahoma';ctx.fillStyle='#cfe2ff';ctx.fillText(db.settings.company_slogan||'TOGETHER FOR A BETTER FUTURE',1360,148);
+ ctx.fillStyle='#fff';ctx.font='25px Tahoma';ctx.fillText((db.settings.company_phone||'0702055715')+' | '+(db.settings.company_address||'کابل‌تاور، کابل، افغانستان'),1360,192);
+ ctx.direction='rtl';ctx.textAlign='right';ctx.fillStyle='#19458f';ctx.font='bold 44px Tahoma';ctx.fillText('رسید دریافت پول',1500,390);
+ ctx.fillStyle='#334155';ctx.font='32px Tahoma';
+ ctx.fillText(`شماره رسید: ${recNo}`,1500,490);
+ ctx.fillText(`نام مشتری: ${c?.name||''}`,1500,568);
+ ctx.fillText(`تاریخ: ${p.date}`,1500,646);
+ ctx.fillText('شماره فاکتور مرتبط:',1500,724);
+ ctx.font='26px Tahoma';
+ let y=772;
+ invDetails.lines.forEach(line=>{
+  ctx.fillText('• '+line,1480,y);
+  y+=46;
+ });
+ let boxY=Math.max(850,y+24);
+ ctx.fillStyle='#eaf0fb';ctx.fillRect(80,boxY,1440,130);
+ ctx.fillStyle='#19458f';ctx.font='bold 43px Tahoma';ctx.fillText(`مبلغ دریافتی: ${money(p.amount)}`,1470,boxY+80);
+ let afterBoxY=boxY+230;
+ ctx.fillStyle='#334155';ctx.font='34px Tahoma';ctx.fillText(`مانده حساب قبل از پرداخت: ${money(previous)}`,1480,afterBoxY);
+ ctx.fillStyle='#19458f';ctx.font='bold 38px Tahoma';ctx.fillText(`مانده حساب جدید: ${money(p.newBalance)}`,1480,afterBoxY+80);
+ ctx.fillStyle='#64748b';ctx.font='29px Tahoma';ctx.fillText(`یادداشت: ${p.note||'—'}`,1480,afterBoxY+160);
+ ctx.textAlign='center';ctx.fillText((db.settings.company_slogan||'TOGETHER FOR A BETTER FUTURE')+' | با هم برای آینده بهتر',800,afterBoxY+290);ctx.fillText('با تشکر از پرداخت شما',800,afterBoxY+350);
+ const logoObj=new Image();
+ logoObj.src=BRAND_LOGO;
+ if(logoObj.complete)ctx.drawImage(logoObj,1385,55,130,130);
+ return cv;
+}
+
+async function saveReceiptImage(){
+ let p=db.payments.find(x=>x.id===currentReceiptId),cv=receiptCanvas();
+ if(!p||!cv)return;
+ cv.toBlob(async blob=>{
+  if(!blob)return alert('ساخت تصویر رسید موفق نشد.');
+  try{
+   const savedPath=await saveImageToGalleryFolder(blob,'Receipt-'+p.id.slice(-8)+'.png','Receipts');
+   alert('عکس رسید در گالری ذخیره شد:\n'+savedPath);
+  }catch(e){
+   let detail=String((e&&e.message)||e||'خطای نامشخص');
+   alert('ذخیره عکس رسید انجام نشد.\nجزئیات: '+detail);
+  }
+ },'image/png');
+}
+
+async function shareReceiptWhatsApp(){
+ let p=db.payments.find(x=>x.id===currentReceiptId),cv=receiptCanvas();
+ if(!p||!cv)return;
+ cv.toBlob(async blob=>{
+  if(!blob)return alert('ساخت تصویر موفق نشد.');
+  const fileName='Receipt-'+p.id.slice(-8)+'.png';
+  try{
+   let ok=await shareImageBlob(blob,fileName,db.settings.company_name||'RBC Company','رسید دریافت پول');
+   if(!ok){
+    await saveImageToGalleryFolder(blob,fileName,'Receipts');
+    alert('تصویر رسید در گالری ذخیره شد. آن را از گالری در واتساپ ارسال کنید.');
+   }
+  }catch(e){
+   let msg=String((e&&e.message)||e||'');
+   if((e&&e.name==='AbortError')||/cancel/i.test(msg))return;
+   alert('ارسال موفق نشد.\nجزئیات: '+msg);
+  }
+ },'image/png');
+}
+
+function renderLedger(){
+ let id=$('ledgerCustomer').value;
+ if(!id){
+  $('ledgerSummary').innerHTML='';
+  $('ledgerList').innerHTML='<div class="empty">مشتری را انتخاب کنید.</div>';
+  return;
+ }
+
+ let sales=db.sales.filter(s=>s.customerId===id);
+ let payments=db.payments.filter(p=>p.customerId===id);
+ const admin=isAdmin();
+
+ $('ledgerSummary').innerHTML=`
+ <div class="grid">
+  <div class="stat"><small>مجموع خرید</small><strong>${money(customerSales(id))}</strong></div>
+  <div class="stat"><small>پرداخت اولیه</small><strong>${money(sales.reduce((a,s)=>a+num(s.paid),0))}</strong></div>
+  <div class="stat"><small>پرداخت‌های بعدی</small><strong>${money(customerPayments(id))}</strong></div>
+  <div class="stat"><small>باقی‌داری</small><strong>${money(customerBalance(id))}</strong></div>
+ </div>`;
+
+ let rows=[];
+ sales.forEach(s=>{
+  rows.push([
+   esc(s.date),
+   'فروش '+esc(s.invoiceNo),
+   money(s.total),
+   '<button class="btn small" onclick="showInvoice(\''+s.id+'\')">مشاهده</button>'
+  ]);
+ });
+
+ payments.forEach(p=>{
+  rows.push([
+   esc(p.date),
+   'پرداخت '+esc(p.note),
+   money(p.amount),
+   '<div class="actions">'+
+   '<button class="btn small" onclick="showReceipt(\''+p.id+'\')">مشاهده رسید</button>'+
+   (admin?'<button class="btn red small" onclick="deletePayment(\''+p.id+'\')">حذف</button>':'')+
+   '</div>'
+  ]);
+ });
+
+ rows.sort((a,b)=>String(b[0]).localeCompare(String(a[0])));
+ $('ledgerList').innerHTML=rows.length?table(['تاریخ','شرح','مبلغ','عملیات'],rows):'<div class="empty">سابقه‌ای موجود نیست.</div>';
+}
+
+function deletePayment(id){
+ if(!requireAdmin('کارمندان اجازه حذف پرداخت‌ها را ندارند.'))return;
+ let p=db.payments.find(x=>x.id===id);
+ if(!p)return;
+ if(!confirm('آیا از حذف این پرداخت مطمئن هستید؟'))return;
+ db.payments=db.payments.filter(x=>x.id!==id);
+ save();renderLedger();renderAll();
+ alert('پرداخت حذف شد.');
+}
+
+/* ACCOUNTING */
+function renderAccounting(){
+ let sales=totalSales();
+ let paid=totalPaid();
+ let debt=totalDebt();
+ let expenses=totalExpenses();
+ let net=grossProfit()-expenses;
+
+ $('aSales').textContent=money(sales);
+ $('aPaid').textContent=money(paid);
+ $('aDebt').textContent=money(debt);
+ $('aNet').textContent=money(net);
+}
+
+/* PROFIT & ACCURACY */
+function saveFinanceVars(){
+ if(!requireAdmin('مقادیر مالی دوره فقط توسط مدیر قابل تغییر است.')){
+  renderProfitAccuracy(true);
+  return;
+ }
+ db.financeVars.cashCur=snum($('faCashCur').value);
+ db.financeVars.cashPrev=snum($('faCashPrev').value);
+ db.financeVars.debtPrev=snum($('faDebtPrev').value);
+ let rawOverride=$('faDebtCurOverride').value.trim();
+ db.financeVars.debtCurOverride=rawOverride===''?null:snum(rawOverride);
+ save(false);
+ renderProfitAccuracy(false);
+}
+
+function renderProfitAccuracy(populateInputs=true){
+ if(!$('profitFormulaLines'))return;
+ if(populateInputs){
+  $('faCashCur').value=db.financeVars.cashCur||0;
+  $('faCashPrev').value=db.financeVars.cashPrev||0;
+  $('faDebtPrev').value=db.financeVars.debtPrev||0;
+  $('faDebtCurOverride').value=(db.financeVars.debtCurOverride===null||db.financeVars.debtCurOverride===undefined)?'':db.financeVars.debtCurOverride;
+ }
+ const pf=computeProfitFormula();
+ $('profitFormulaLines').innerHTML=`
+  <div class="calc-line"><span>قرض فعلی:</span><strong>${money(pf.debtCur)}</strong></div>
+  <div class="calc-line"><span>مواد خام و پخته فعلی (شامل وسایل و ماشینری):</span><strong>${money(pf.matCur)}</strong></div>
+  <div class="calc-line"><span>پول نقد فعلی:</span><strong>${money(pf.cashCur)}</strong></div>
+  <div class="calc-line" style="background:#f3f8ff;padding:6px"><span>جمع بخش فعلی:</span><strong>${money(pf.curPart)}</strong></div>
+  <div class="calc-line"><span>منهای قرض قبلی:</span><strong>${money(pf.debtPrev)}</strong></div>
+  <div class="calc-line"><span>منهای مواد خام و پخته قبلی:</span><strong>${money(pf.matPrev)}</strong></div>
+  <div class="calc-line"><span>منهای نقد قبلی:</span><strong>${money(pf.cashPrev)}</strong></div>
+  <div class="calc-line" style="background:#fff8ee;padding:6px"><span>جمع بخش قبلی:</span><strong>${money(pf.prevPart)}</strong></div>
+ `;
+ const pBox=$('profitFormulaResult');
+ pBox.className='res-box '+(pf.value>=0?'res-ok':'res-warn');
+ pBox.textContent='مفاد: '+money(pf.value);
+
+ const af=computeAccuracyFormula();
+ $('accuracyFormulaLines').innerHTML=`
+  <div class="calc-line"><span>فروشات:</span><strong>${money(af.salesVal)}</strong></div>
+  <div class="calc-line"><span>قرض سابقه:</span><strong>${money(af.priorDebtVal)}</strong></div>
+  <div class="calc-line"><span>نقد سابقه:</span><strong>${money(af.cashPrevVal)}</strong></div>
+  <div class="calc-line" style="background:#f3f8ff;padding:6px"><span>جمع طرف مثبت (فروشات + قرض سابقه + نقد سابقه):</span><strong>${money(af.leftPart)}</strong></div>
+  <div class="calc-line"><span>منهای هزینه‌ها:</span><strong>${money(af.expVal)}</strong></div>
+  <div class="calc-line"><span>منهای قرض فعلی:</span><strong>${money(af.debtCurVal)}</strong></div>
+  <div class="calc-line"><span>منهای نقد فعلی:</span><strong>${money(af.cashCurVal)}</strong></div>
+  <div class="calc-line" style="background:#fff8ee;padding:6px"><span>جمع طرف کسرشونده (هزینه‌ها + قرض فعلی + نقد فعلی):</span><strong>${money(af.rightPart)}</strong></div>
+ `;
+ const aBox=$('accuracyFormulaResult');
+ aBox.className='res-box '+(Math.abs(af.value)<0.001?'res-ok':(af.value>0?'res-info':'res-warn'));
+ aBox.textContent='نتیجه دقت حساب: '+money(af.value);
+}
+
+function renderAll(){
+ if($('headerName'))updateHeaderBranding();
+ if($('dSales'))renderDashboard();
+ if($('customerList'))renderCustomers();
+ if($('priorDebtList'))renderPriorDebts();
+ if($('productList'))renderProducts();
+ if($('materialList'))renderMaterials();
+ if($('invoiceList'))renderInvoices();
+ if($('ledgerCustomer')&&$('ledgerCustomer').value)renderLedger();
+ if($('aSales'))renderAccounting();
+ if($('profitFormulaLines'))renderProfitAccuracy(true);
+ if($('expenseList'))renderExpenses();
+ if($('rFrom')&&$('rTo').value)renderReports();
+ applyRolePermissionsUI();
+}
+
+/* EXPENSE MANAGEMENT + MAX 20 ITEMS PHOTO INVOICE */
+function saveExpense(){
+ let name=$('eName').value.trim();
+ let amount=num($('eAmount').value);
+ if(!name)return alert('عنوان مصرف را وارد کنید.');
+ if(amount<=0)return alert('مبلغ مصرف را وارد کنید.');
+
+ let id=$('eId').value;
+ if(id && !requireAdmin('کارمندان نمی‌توانند هزینه‌های ثبت‌شده را ویرایش کنند.'))return;
+ let expense={
+  id:id||uid(),
+  name,
+  amount,
+  category:$('eCategory').value,
+  date:$('eDate').value||today(),
+  createdBy:db.settings.user_name||'کاربر',
+  updatedAt:Date.now()
+ };
+ if(id){
+  let index=db.expenses.findIndex(x=>x.id===id);
+  if(index>=0)db.expenses[index]=expense;
+ }else{db.expenses.push(expense);}
+
+ save();clearExpense();renderExpenses();renderAll();
+ alert('مصرف ذخیره شد.');
+}
+
+function clearExpense(){['eId','eName','eAmount','eCategory'].forEach(id=>$(id).value='');}
+
+function editExpense(id){
+ if(!requireAdmin())return;
+ let e=db.expenses.find(x=>x.id===id);
+ if(!e)return;
+ $('eId').value=e.id;$('eName').value=e.name;$('eAmount').value=e.amount;$('eCategory').value=e.category||'';$('eDate').value=e.date||today();
+}
+
+function deleteExpense(id){
+ if(!requireAdmin())return;
+ if(!confirm('این مصرف حذف شود؟'))return;
+ db.expenses=db.expenses.filter(x=>x.id!==id);
+ selectedExpenseSet.delete(id);
+ save();renderExpenses();renderAll();
+}
+
+function toggleExpenseCheck(id,el){
+ if(el.checked){
+  if(selectedExpenseSet.size>=20){
+   el.checked=false;
+   return alert('در یک عکس فاکتور حداکثر ۲۰ هزینه می‌تواند قرار بگیرد.');
+  }
+  selectedExpenseSet.add(id);
+ }else{
+  selectedExpenseSet.delete(id);
+ }
+ if($('expSelBadge'))$('expSelBadge').textContent=selectedExpenseSet.size+' / ۲۰ انتخاب‌شده';
+}
+
+function selectTop20Expenses(){
+ selectedExpenseSet.clear();
+ let list=[...db.expenses].sort((a,b)=>b.date.localeCompare(a.date)).slice(0,20);
+ list.forEach(e=>selectedExpenseSet.add(e.id));
+ renderExpenses();
+}
+
+function clearSelectedExpenses(){
+ selectedExpenseSet.clear();
+ renderExpenses();
+}
+
+function renderExpenses(){
+ if($('expSelBadge'))$('expSelBadge').textContent=selectedExpenseSet.size+' / ۲۰ انتخاب‌شده';
+ let list=[...db.expenses].sort((a,b)=>b.date.localeCompare(a.date));
+ const admin=isAdmin();
+ $('expenseList').innerHTML=list.length?table(
+  ['انتخاب','تاریخ','عنوان مصرف','دسته‌بندی','مبلغ','عملیات'],
+  list.map(e=>[
+   '<input type="checkbox" style="width:18px;height:18px;margin:0" '+(selectedExpenseSet.has(e.id)?'checked':'')+' onchange="toggleExpenseCheck(\''+e.id+'\',this)">',
+   esc(e.date),esc(e.name),esc(e.category||'عمومی'),money(e.amount),
+   '<div class="actions"><button class="btn purple small" onclick="exportSingleExpensePhoto(\''+e.id+'\')">رسید عکس</button>'+
+   (admin?'<button class="btn small" onclick="editExpense(\''+e.id+'\')">ویرایش</button><button class="btn red small" onclick="deleteExpense(\''+e.id+'\')">حذف</button>':'')+
+   '</div>'
+  ])
+ ):'<div class="empty">هنوز مصرفی ثبت نشده است.</div>';
+}
+
+function openBrandedTablePhoto(cfg){
+ const cv=document.createElement('canvas');
+ const W=1240;
+ const rows=cfg.rows.slice(0,20);
+ const H=340+(rows.length+1)*52+cfg.totals.length*44;
+ cv.width=W;cv.height=H;
+ const ctx=cv.getContext('2d');
+
+ ctx.fillStyle='#ffffff';
+ ctx.fillRect(0,0,W,H);
+
+ ctx.fillStyle='#123f91';
+ ctx.fillRect(0,0,W,185);
+
+ ctx.fillStyle='#ffffff';
+ ctx.fillRect(W-170,22,135,135);
+ const logoImg=new Image();
+ logoImg.onload=()=>{
+  ctx.drawImage(logoImg,W-162,30,119,119);
+  ctx.textAlign='right';
+  ctx.fillStyle='#ffffff';
+  ctx.font='bold 42px Tahoma, Arial';
+  ctx.fillText(db.settings.company_name||'RBC Company',W-190,74);
+  ctx.fillStyle='#cfe2ff';
+  ctx.font='bold 21px Tahoma, Arial';
+  ctx.fillText(db.settings.company_slogan||'TOGETHER FOR A BETTER FUTURE',W-190,112);
+  ctx.fillStyle='#e2eefc';
+  ctx.font='18px Tahoma, Arial';
+  ctx.fillText((db.settings.company_address||'')+' | '+(db.settings.company_phone||''),W-190,146);
+
+  ctx.fillStyle='#f1f5fb';
+  ctx.fillRect(40,205,W-80,54);
+  ctx.fillStyle='#123f91';
+  ctx.font='bold 22px Tahoma, Arial';
+  ctx.fillText(cfg.title,W-60,240);
+  ctx.textAlign='left';
+  ctx.fillStyle='#334155';
+  ctx.font='19px Tahoma, Arial';
+  ctx.fillText('تاریخ: '+today(),60,240);
+
+  let y=280;
+  const cols=cfg.headers.length;
+  const colW=(W-80)/cols;
+  ctx.fillStyle='#19458f';
+  ctx.fillRect(40,y,W-80,48);
+  ctx.fillStyle='#ffffff';
+  ctx.font='bold 19px Tahoma, Arial';
+  cfg.headers.forEach((h,i)=>{
+   ctx.textAlign='center';
+   ctx.fillText(h,W-40-(i*colW)-(colW/2),y+31);
+  });
+  y+=48;
+
+  ctx.font='18px Tahoma, Arial';
+  rows.forEach((r,idx)=>{
+   ctx.fillStyle=idx%2===0?'#ffffff':'#f8fafd';
+   ctx.fillRect(40,y,W-80,48);
+   ctx.strokeStyle='#e2e8f0';
+   ctx.strokeRect(40,y,W-80,48);
+   ctx.fillStyle='#1e293b';
+   r.forEach((cell,cIdx)=>{
+    ctx.textAlign='center';
+    let t=String(cell??'');
+    if(t.length>28)t=t.slice(0,27)+'…';
+    ctx.fillText(t,W-40-(cIdx*colW)-(colW/2),y+31);
+   });
+   y+=48;
+  });
+
+  y+=16;
+  cfg.totals.forEach((t,i)=>{
+   ctx.fillStyle='#eef4fc';
+   ctx.fillRect(40,y+(i*40),W-80,38);
+   ctx.fillStyle='#123f91';
+   ctx.font='bold 20px Tahoma, Arial';
+   ctx.textAlign='right';
+   ctx.fillText(t.label,W-60,y+(i*40)+26);
+   ctx.textAlign='left';
+   ctx.fillText(t.val,60,y+(i*40)+26);
+  });
+
+  ctx.textAlign='center';
+  ctx.fillStyle='#64748b';
+  ctx.font='18px Tahoma, Arial';
+  ctx.fillText((db.settings.company_name||'RBC Company')+' — '+(db.settings.company_slogan||'TOGETHER FOR A BETTER FUTURE'),W/2,H-24);
+
+  customPhotoDataUrl=cv.toDataURL('image/png');
+  customPhotoFilename=cfg.filename;
+  $('photoInvoicePreview').src=customPhotoDataUrl;
+  $('photoInvoiceTitle').textContent=cfg.title;
+  $('photoInvoiceModal').style.display='block';
+ };
+ logoImg.src=BRAND_LOGO;
+}
+
+function closePhotoInvoiceModal(){$('photoInvoiceModal').style.display='none';}
+
+async function savePhotoInvoiceToGallery(){
+ if(!customPhotoDataUrl)return;
+ const res=await fetch(customPhotoDataUrl);
+ const blob=await res.blob();
+ const saved=await saveImageToGalleryFolder(blob,customPhotoFilename,'Invoices');
+ alert('عکس فاکتور در گالری ذخیره شد:\n'+saved);
+}
+
+async function sharePhotoInvoice(){
+ if(!customPhotoDataUrl)return;
+ const res=await fetch(customPhotoDataUrl);
+ const blob=await res.blob();
+ const ok=await shareImageBlob(blob,customPhotoFilename,db.settings.company_name||'RBC Company',customPhotoFilename);
+ if(!ok){
+  await saveImageToGalleryFolder(blob,customPhotoFilename,'Invoices');
+  alert('عکس در گالری ذخیره شد؛ اکنون آن را در واتساپ ارسال کنید.');
+ }
+}
+
+function exportSingleExpensePhoto(id){
+ const e=db.expenses.find(x=>x.id===id);
+ if(!e)return;
+ openBrandedTablePhoto({
+  title:'رسید هزینه — RBC Company',
+  headers:['ردیف','عنوان هزینه','دسته‌بندی','تاریخ','مبلغ'],
+  rows:[['1',e.name,e.category||'عمومی',e.date,money(e.amount)]],
+  totals:[{label:'مبلغ کل رسید',val:money(e.amount)}],
+  filename:'RBC-Expense-'+e.id.slice(-6)+'.png'
+ });
+}
+
+function exportSelectedExpensesPhoto(){
+ if(selectedExpenseSet.size===0)return alert('لطفاً ابتدا هزینه‌های مورد نظر را (حداکثر ۲۰ مورد) تیک بزنید.');
+ if(selectedExpenseSet.size>20)return alert('در یک عکس حداکثر ۲۰ هزینه مجاز است.');
+ const list=db.expenses.filter(e=>selectedExpenseSet.has(e.id)).slice(0,20);
+ const sum=list.reduce((a,e)=>a+num(e.amount),0);
+ openBrandedTablePhoto({
+  title:'فاکتور هزینه‌ها ('+list.length+' از حداکثر ۲۰ قلم)',
+  headers:['ردیف','عنوان هزینه','دسته‌بندی','تاریخ','مبلغ'],
+  rows:list.map((e,i)=>[String(i+1),e.name,e.category||'عمومی',e.date,money(e.amount)]),
+  totals:[{label:'تعداد اقلام',val:list.length+' قلم'},{label:'مجموع هزینه‌ها',val:money(sum)}],
+  filename:'RBC-Expenses-Sheet-'+today()+'.png'
+ });
+}
+
+function exportMaterialsPhotoInvoice(){
+ let list=selectedMaterialSet.size>0
+  ?db.materials.filter(m=>selectedMaterialSet.has(m.id))
+  :db.materials;
+ if(!list.length)return alert('هیچ موردی در بخش مواد خام و پخته ثبت نشده است.');
+ if(list.length>20)list=list.slice(0,20);
+ const totalVal=list.reduce((a,m)=>a+(num(m.qty)*num(m.price)),0);
+ openBrandedTablePhoto({
+  title:'فاکتور مواد خام و پخته / ماشینری ('+list.length+' قلم)',
+  headers:['ردیف','دوره / نوع','نام','مقدار','قیمت واحد','مجموع'],
+  rows:list.map((m,i)=>[
+   String(i+1),
+   (m.period==='current'?'فعلی':'قبلی')+' - '+m.kind,
+   m.name,
+   num(m.qty)+' '+(m.unit||''),
+   money(m.price),
+   money(num(m.qty)*num(m.price))
+  ]),
+  totals:[{label:'تعداد اقلام',val:list.length+' قلم'},{label:'جمع کل',val:money(totalVal)}],
+  filename:'RBC-Materials-'+today()+'.png'
+ });
+}
+
+function exportProfitAccuracyImage(){
+ const pf=computeProfitFormula();
+ const af=computeAccuracyFormula();
+ openBrandedTablePhoto({
+  title:'گزارش مفاد و دقت حساب — RBC Company',
+  headers:['بخش','شرح محاسبه','مبلغ'],
+  rows:[
+   ['مفاد','قرض فعلی + مواد خام/پخته فعلی + نقد فعلی',money(pf.curPart)],
+   ['مفاد','قرض قبلی + مواد خام/پخته قبلی + نقد قبلی',money(pf.prevPart)],
+   ['نتیجه مفاد','مفاد خالص',money(pf.value)],
+   ['دقت حساب','فروشات + قرض سابقه + نقد سابقه',money(af.leftPart)],
+   ['دقت حساب','هزینه‌ها + قرض فعلی + نقد فعلی',money(af.rightPart)],
+   ['نتیجه دقت حساب','تراز حساب',money(af.value)]
+  ],
+  totals:[{label:'مفاد',val:money(pf.value)},{label:'دقت حساب',val:money(af.value)}],
+  filename:'RBC-Profit-Accuracy-'+today()+'.png'
+ });
+}
+
+/* REPORTS */
+function rangeFilter(items,from,to,field){
+ return items.filter(x=>(!from||x[field]>=from)&&(!to||x[field]<=to));
+}
+
+function renderReports(){
+ let from=$('rFrom').value;
+ let to=$('rTo').value;
+ let sales=rangeFilter(db.sales,from,to,'date');
+ let expenses=rangeFilter(db.expenses,from,to,'date');
+ let amount=sales.reduce((a,s)=>a+num(s.total),0);
+ let cost=sales.reduce((a,s)=>a+num(s.costTotal),0);
+ let exp=expenses.reduce((a,e)=>a+num(e.amount),0);
+
+ $('reportResult').innerHTML=`
+ <div class="grid">
+  <div class="stat"><small>تعداد فاکتورها</small><strong>${sales.length}</strong></div>
+  <div class="stat"><small>مجموع فروش</small><strong>${money(amount)}</strong></div>
+  <div class="stat"><small>قیمت تمام‌شده</small><strong>${money(cost)}</strong></div>
+  <div class="stat"><small>سود ناخالص</small><strong>${money(amount-cost)}</strong></div>
+  <div class="stat"><small>هزینه‌ها</small><strong>${money(exp)}</strong></div>
+  <div class="stat"><small>سود خالص</small><strong>${money(amount-cost-exp)}</strong></div>
+ </div>`;
+ renderMonthly();
+}
+
+function renderMonthly(){
+ let map={};
+ db.sales.forEach(s=>{
+  let m=(s.date||'').slice(0,7);
+  if(m)map[m]=(map[m]||0)+num(s.total);
+ });
+ let keys=Object.keys(map).sort().reverse();
+ $('monthlyReport').innerHTML=keys.length?table(['ماه','مجموع فروش'],keys.map(k=>[k,money(map[k])])):'<div class="empty">گزارش موجود نیست.</div>';
+}
+
+/* SETTINGS & ONLINE TEAM SYNC */
+function loadSettings(){
+ $('sCompany').value=db.settings.company_name||'RBC Company';
+ $('sPhone').value=db.settings.company_phone||'0702055715';
+ $('sAddress').value=db.settings.company_address||'کابل‌تاور، کابل، افغانستان';
+ $('sSlogan').value=db.settings.company_slogan||'TOGETHER FOR A BETTER FUTURE';
+ $('sCurrency').value=db.settings.currency||'AFN';
+ $('sPrefix').value=db.settings.invoice_prefix||'RBC-';
+ $('sNext').value=db.settings.next_invoice_number||1;
+ $('sRecPrefix').value=db.settings.receipt_prefix||'REC-';
+ $('sRecNext').value=db.settings.next_receipt_number||1;
+ if($('sDeviceRole'))$('sDeviceRole').value=db.settings.role||'admin';
+ if($('sDeviceUser'))$('sDeviceUser').value=db.settings.user_name||'';
+ if($('sSyncEndpoint'))$('sSyncEndpoint').value=db.settings.sync_url||'';
+ if($('sTeamCode'))$('sTeamCode').value=db.settings.team_code||'RBC-TEAM-10';
+ applyRolePermissionsUI();
+}
+
+function saveSettings(){
+ if(!requireAdmin('فقط مدیر می‌تواند تنظیمات شرکت را تغییر دهد.'))return;
+ let company=$('sCompany').value.trim();
+ let phone=$('sPhone').value.trim();
+ let address=$('sAddress').value.trim();
+ let slogan=$('sSlogan').value.trim();
+ let currency=$('sCurrency').value;
+ let prefix=$('sPrefix').value.trim();
+ let next=Number($('sNext').value);
+ let recPrefix=$('sRecPrefix').value.trim();
+ let recNext=Number($('sRecNext').value);
+
+ if(!company)return alert('نام شرکت را وارد کنید.');
+ if(!prefix)return alert('پیشوند فاکتور را وارد کنید.');
+ if(!Number.isInteger(next)||next<1)return alert('شماره بعدی فاکتور باید عدد صحیح و بیشتر از صفر باشد.');
+ if(!recPrefix)return alert('پیشوند رسید را وارد کنید.');
+ if(!Number.isInteger(recNext)||recNext<1)return alert('شماره بعدی رسید باید عدد صحیح و بیشتر از صفر باشد.');
+
+ db.settings.company_name=company;
+ db.settings.company_phone=phone;
+ db.settings.company_address=address;
+ db.settings.company_slogan=slogan;
+ db.settings.currency=currency;
+ db.settings.invoice_prefix=prefix;
+ db.settings.next_invoice_number=next;
+ db.settings.receipt_prefix=recPrefix;
+ db.settings.next_receipt_number=recNext;
+
+ save();
+ renderAll();
+ alert('تنظیمات شرکت با موفقیت ذخیره شد.');
+}
+
+function saveTeamSyncConfig(){
+ let prevRole=db.settings.role||'admin';
+ let newRole=$('sDeviceRole').value;
+ if(prevRole==='staff' && newRole==='admin'){
+  return alert('تغییر نقش از کارمند به مدیر فقط با تایید مدیر یا نسخه مدیر امکان‌پذیر است.');
+ }
+ db.settings.role=newRole;
+ db.settings.user_name=$('sDeviceUser').value.trim()||'کاربر';
+ if(isAdmin()){
+  db.settings.sync_url=$('sSyncEndpoint').value.trim().replace(/\/$/,'');
+  db.settings.team_code=$('sTeamCode').value.trim()||'RBC-TEAM-10';
+ }
+ save(false);
+ alert('تنظیمات همگام‌سازی ذخیره شد.');
+}
+
+function mergeArraysById(localArr,remoteArr){
+ const map=new Map();
+ (localArr||[]).forEach(x=>map.set(x.id,x));
+ const admin=isAdmin();
+ (remoteArr||[]).forEach(x=>{
+  const prev=map.get(x.id);
+  if(!prev){
+   map.set(x.id,x);
+  }else if(admin){
+   if((x.updatedAt||0)>=(prev.updatedAt||0))map.set(x.id,x);
+  }else{
+   map.set(x.id,prev);
+  }
+ });
+ return Array.from(map.values());
+}
+
+async function syncTeamData(manual=false){
+ if(!navigator.onLine){
+  if(manual)alert('شما آفلاین هستید؛ اطلاعات روی گوشی شما ذخیره است و با اتصال به اینترنت منتقل می‌شود.');
+  return;
+ }
+ const base=(db.settings.sync_url||'').trim().replace(/\/$/,'');
+ if(!base){
+  if(manual)alert('ابتدا در بخش تنظیمات، آدرس همگام‌سازی آنلاین را وارد کنید.');
+  return;
+ }
+ const url=`${base}/rbc_sync/${encodeURIComponent(db.settings.team_code||'RBC-TEAM-10')}.json`;
+ try{
+  const r=await fetch(url);
+  const remote=await r.json();
+  if(remote&&typeof remote==='object'){
+   db.customers=mergeArraysById(db.customers,remote.customers);
+   db.products=mergeArraysById(db.products,remote.products);
+   db.sales=mergeArraysById(db.sales,remote.sales);
+   db.payments=mergeArraysById(db.payments,remote.payments);
+   db.expenses=mergeArraysById(db.expenses,remote.expenses);
+   db.priorDebts=mergeArraysById(db.priorDebts,remote.priorDebts);
+   db.materials=mergeArraysById(db.materials,remote.materials);
+   if(!isAdmin()&&remote.financeVars){
+    db.financeVars={...db.financeVars,...remote.financeVars};
+   }
+  }
+  await fetch(url,{
+   method:'PUT',
+   headers:{'Content-Type':'application/json'},
+   body:JSON.stringify({
+    customers:db.customers,
+    products:db.products,
+    sales:db.sales,
+    payments:db.payments,
+    expenses:db.expenses,
+    priorDebts:db.priorDebts,
+    materials:db.materials,
+    financeVars:db.financeVars,
+    syncedAt:Date.now()
+   })
+  });
+  localStorage.setItem(KEY,JSON.stringify(db));
+  renderAll();
+  if(manual)alert('همگام‌سازی بین شما و کارمندان انجام شد.');
+ }catch(e){
+  if(manual)alert('خطا در همگام‌سازی آنلاین. آدرس سرور و اتصال اینترنت را بررسی کنید.');
+ }
+}
+
+/* BACKUP & RESTORE */
+function downloadBackup(){
+ let data=JSON.stringify(db,null,2);
+ let blob=new Blob([data],{type:'application/json'});
+ let a=document.createElement('a');
+ a.href=URL.createObjectURL(blob);
+ a.download='RBC_Backup_'+today()+'.json';
+ document.body.appendChild(a);
+ a.click();
+ document.body.removeChild(a);
+ setTimeout(()=>URL.revokeObjectURL(a.href),2000);
+ alert('فایل پشتیبان آماده شد.');
+}
+
+function restoreBackup(){
+ if(!requireAdmin('کارمندان اجازه بازیابی فایل پشتیبان را ندارند.'))return;
+ let input=$('backupFile');
+ if(!input||!input.files.length)return alert('ابتدا فایل پشتیبان را انتخاب کنید.');
+ if(!confirm('اطلاعات فعلی با فایل پشتیبان جایگزین شود؟'))return;
+
+ let reader=new FileReader();
+ reader.onload=function(){
+  try{
+   let d=JSON.parse(reader.result);
+   if(!d||!Array.isArray(d.customers)||!Array.isArray(d.products)||!Array.isArray(d.sales))
+    throw new Error('Invalid backup');
+
+   let base=initialDB();
+   db={
+    ...base,
+    ...d,
+    customers:Array.isArray(d.customers)?d.customers:[],
+    products:Array.isArray(d.products)?d.products:[],
+    sales:Array.isArray(d.sales)?d.sales:[],
+    payments:Array.isArray(d.payments)?d.payments:[],
+    expenses:Array.isArray(d.expenses)?d.expenses:[],
+    priorDebts:Array.isArray(d.priorDebts)?d.priorDebts:[],
+    materials:Array.isArray(d.materials)?d.materials:[],
+    financeVars:{...base.financeVars,...(d.financeVars||{})},
+    settings:{...base.settings,...(d.settings||{})}
+   };
+   save(false);refreshSelectors();renderAll();
+   alert('اطلاعات با موفقیت بازیابی شد.');
+  }catch(e){
+   alert('فایل پشتیبان معتبر نیست.');
+  }
+ };
+ reader.readAsText(input.files[0]);
+}
+
+window.addEventListener('DOMContentLoaded',()=>{
+ refreshSelectors();
+ renderDashboard();
+ applyRolePermissionsUI();
+});
+</script>
+</body>
+</html>
