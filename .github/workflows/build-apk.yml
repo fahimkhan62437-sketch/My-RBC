@@ -48,7 +48,7 @@ jobs:
       - name: Set Exact RBC Company Logo as Android App Icon
         run: |
           pip install pillow
-          python3 - << 'EOF'
+          cat << 'EOF' > set_icon.py
           import os
           from PIL import Image
 
@@ -67,4 +67,47 @@ jobs:
                   target_dir = os.path.join(res_dir, folder)
                   os.makedirs(target_dir, exist_ok=True)
                   resized = img.resize((size, size), Image.LANCZOS)
-                  resized.save(os.path.join(target_dir, "ic_launcher.png
+                  resized.save(os.path.join(target_dir, "ic_launcher.png"))
+                  resized.save(os.path.join(target_dir, "ic_launcher_round.png"))
+          EOF
+          python3 set_icon.py
+          rm -f set_icon.py
+
+      - name: Ensure Firebase, network, storage & share permissions in AndroidManifest
+        run: |
+          MANIFEST="android/app/src/main/AndroidManifest.xml"
+          if [ -f "$MANIFEST" ]; then
+            cat << 'EOF' > update_manifest.py
+          manifest_path = "android/app/src/main/AndroidManifest.xml"
+          with open(manifest_path, "r", encoding="utf-8") as f:
+              content = f.read()
+
+          permissions = [
+              '    <uses-permission android:name="android.permission.INTERNET" />',
+              '    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />',
+              '    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />',
+              '    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />'
+          ]
+
+          for perm in permissions:
+              if perm.strip() not in content:
+                  content = content.replace("<application", perm + "\n    <application", 1)
+
+          with open(manifest_path, "w", encoding="utf-8") as f:
+              f.write(content)
+          EOF
+            python3 update_manifest.py
+            rm -f update_manifest.py
+          fi
+
+      - name: Build debug APK
+        run: |
+          cd android
+          chmod +x gradlew
+          ./gradlew assembleDebug
+
+      - name: Upload APK artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: app-debug
+          path: android/app/build/outputs/apk/debug/app-debug.apk
